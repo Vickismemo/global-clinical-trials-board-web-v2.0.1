@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T12:17:48Z",
-  "sourceProcessedAt": "2026-11-29T12:17:48Z",
+  "generatedAt": "2026-11-30T14:06:42Z",
+  "sourceProcessedAt": "2026-11-30T14:06:42Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 407,
+  "recordCount": 415,
   "records": [
     {
       "id": "CTR20260083",
@@ -14652,6 +14652,294 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264465",
       "plainSummary": "NMPA 公开登记：盐酸吉卡昔替尼片；适应症：血小板 50-100×10^9 /L 的骨髓纤维化。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264525",
+      "identifiers": {
+        "nmpa": "CTR20264525"
+      },
+      "briefTitle": "雌二醇地屈孕酮片人体生物等效性试验",
+      "officialTitle": "雌二醇地屈孕酮片人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品为激素替代治疗（HRT）药物，适用于治疗绝经后至少12个月的女性的雌激素缺乏症状"
+      ],
+      "keywords": [
+        "雌二醇地屈孕酮片"
+      ],
+      "interventions": [
+        {
+          "name": "雌二醇地屈孕酮片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "雌二醇地屈孕酮片人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264525",
+      "plainSummary": "NMPA 公开登记：雌二醇地屈孕酮片；适应症：本品为激素替代治疗（HRT）药物，适用于治疗绝经后至少12个月的女性的雌激素缺乏症状。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264523",
+      "identifiers": {
+        "nmpa": "CTR20264523"
+      },
+      "briefTitle": "甲磺酸奥希替尼片空腹人体生物等效性研究",
+      "officialTitle": "甲磺酸奥希替尼片空腹人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "非小细胞肺癌（NSCLC）"
+      ],
+      "keywords": [
+        "甲磺酸奥希替尼片"
+      ],
+      "interventions": [
+        {
+          "name": "甲磺酸奥希替尼片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "甲磺酸奥希替尼片空腹人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264523",
+      "plainSummary": "NMPA 公开登记：甲磺酸奥希替尼片；适应症：非小细胞肺癌（NSCLC）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264517",
+      "identifiers": {
+        "nmpa": "CTR20264517"
+      },
+      "briefTitle": "SHR-1219在血液系统肿瘤患者中I期临床研究",
+      "officialTitle": "SHR-1219在血液系统肿瘤患者中I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "血液系统肿瘤"
+      ],
+      "keywords": [
+        "注射用SHR-1219"
+      ],
+      "interventions": [
+        {
+          "name": "注射用SHR-1219",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "SHR-1219在血液系统肿瘤患者中I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264517",
+      "plainSummary": "NMPA 公开登记：注射用SHR-1219；适应症：血液系统肿瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264507",
+      "identifiers": {
+        "nmpa": "CTR20264507"
+      },
+      "briefTitle": "评估盐酸他喷他多注射液用于腹部手术术后镇痛的一项多中心、随机、双盲、阳性药平行对照的II期临床试验",
+      "officialTitle": "评估盐酸他喷他多注射液用于腹部手术术后镇痛的一项多中心、随机、双盲、阳性药平行对照的II期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于术后或骨折疼痛、癌性疼痛等各种急、慢性疼痛"
+      ],
+      "keywords": [
+        "盐酸他喷他多注射液"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸他喷他多注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估盐酸他喷他多注射液用于腹部手术术后镇痛的一项多中心、随机、双盲、阳性药平行对照的II期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264507",
+      "plainSummary": "NMPA 公开登记：盐酸他喷他多注射液；适应症：用于术后或骨折疼痛、癌性疼痛等各种急、慢性疼痛。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264504",
+      "identifiers": {
+        "nmpa": "CTR20264504"
+      },
+      "briefTitle": "艾米迈托赛注射液治疗大量蛋白尿G4期糖尿病肾病患者的多中心、随机双盲、安慰剂对照II/III期临床试验",
+      "officialTitle": "艾米迈托赛注射液治疗大量蛋白尿G4期糖尿病肾病患者的多中心、随机双盲、安慰剂对照II/III期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "治疗大量尿蛋白G4期糖尿病肾病"
+      ],
+      "keywords": [
+        "艾米迈托赛注射液"
+      ],
+      "interventions": [
+        {
+          "name": "艾米迈托赛注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "艾米迈托赛注射液治疗大量蛋白尿G4期糖尿病肾病患者的多中心、随机双盲、安慰剂对照II/III期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE1_PHASE2",
+      "developmentStageLabel": "Ⅰ/Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264504",
+      "plainSummary": "NMPA 公开登记：艾米迈托赛注射液；适应症：治疗大量尿蛋白G4期糖尿病肾病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264476",
+      "identifiers": {
+        "nmpa": "CTR20264476"
+      },
+      "briefTitle": "HRS-1518治疗晚期实体瘤的临床研究",
+      "officialTitle": "HRS-1518治疗晚期实体瘤的临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期实体瘤"
+      ],
+      "keywords": [
+        "HRS-1518片"
+      ],
+      "interventions": [
+        {
+          "name": "HRS-1518片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HRS-1518治疗晚期实体瘤的临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264476",
+      "plainSummary": "NMPA 公开登记：HRS-1518片；适应症：晚期实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264462",
+      "identifiers": {
+        "nmpa": "CTR20264462"
+      },
+      "briefTitle": "氟比洛芬凝胶贴膏生物等效性试验",
+      "officialTitle": "氟比洛芬凝胶贴膏生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "变形性关节症、肩关节周围炎、肌腱腱鞘炎、腱周围炎、上腕骨上髁炎、筋？痛、外伤之肿胀疼痛等上述疾患及症状之镇痛消炎。"
+      ],
+      "keywords": [
+        "氟比洛芬凝胶贴膏"
+      ],
+      "interventions": [
+        {
+          "name": "氟比洛芬凝胶贴膏",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "氟比洛芬凝胶贴膏生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264462",
+      "plainSummary": "NMPA 公开登记：氟比洛芬凝胶贴膏；适应症：变形性关节症、肩关节周围炎、肌腱腱鞘炎、腱周围炎、上腕骨上髁炎、筋？痛、外伤之肿胀疼痛等上述疾患及症状之镇痛消炎。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264458",
+      "identifiers": {
+        "nmpa": "CTR20264458"
+      },
+      "briefTitle": "评价SCT810在健康志愿者和血友病A/B患者中的安全性、耐受性、药代动力学、药效学和有效性",
+      "officialTitle": "评价SCT810在健康志愿者和血友病A/B患者中的安全性、耐受性、药代动力学、药效学和有效性",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "伴或不伴抑制物的中重型血友病A(HA)或血友病B(HB)"
+      ],
+      "keywords": [
+        "SCT810注射液"
+      ],
+      "interventions": [
+        {
+          "name": "SCT810注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价SCT810在健康志愿者和血友病A/B患者中的安全性、耐受性、药代动力学、药效学和有效性"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264458",
+      "plainSummary": "NMPA 公开登记：SCT810注射液；适应症：伴或不伴抑制物的中重型血友病A(HA)或血友病B(HB)。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
