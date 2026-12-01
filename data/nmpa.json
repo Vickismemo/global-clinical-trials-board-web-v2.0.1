@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T14:06:42Z",
-  "sourceProcessedAt": "2026-11-30T14:06:42Z",
+  "generatedAt": "2026-12-01T21:42:06Z",
+  "sourceProcessedAt": "2026-12-01T21:42:06Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 415,
+  "recordCount": 427,
   "records": [
     {
       "id": "CTR20260083",
@@ -14940,6 +14940,438 @@
       "developmentStageLabel": "PK 药代动力学试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264458",
       "plainSummary": "NMPA 公开登记：SCT810注射液；适应症：伴或不伴抑制物的中重型血友病A(HA)或血友病B(HB)。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264553",
+      "identifiers": {
+        "nmpa": "CTR20264553"
+      },
+      "briefTitle": "曲安奈德乳膏在中国健康成年参与者中的单中心、随机、开放、单次给药的生物等效性研究（药代动力学对比研究/初步剂量持续时间-效应研究/关键体内生物等效性研究）",
+      "officialTitle": "曲安奈德乳膏在中国健康成年参与者中的单中心、随机、开放、单次给药的生物等效性研究（药代动力学对比研究/初步剂量持续时间-效应研究/关键体内生物等效性研究）",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "局部用皮质类固醇适用于缓解皮质类固醇敏感性皮肤病的炎症和瘙痒症状。"
+      ],
+      "keywords": [
+        "曲安奈德乳膏"
+      ],
+      "interventions": [
+        {
+          "name": "曲安奈德乳膏",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "曲安奈德乳膏在中国健康成年参与者中的单中心、随机、开放、单次给药的生物等效性研究（药代动力学对比研究/初步剂量持续时间-效应研究/关键体内生物等效性研究）"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264553",
+      "plainSummary": "NMPA 公开登记：曲安奈德乳膏；适应症：局部用皮质类固醇适用于缓解皮质类固醇敏感性皮肤病的炎症和瘙痒症状。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264547",
+      "identifiers": {
+        "nmpa": "CTR20264547"
+      },
+      "briefTitle": "BL-M08D1 在局部晚期或转移性泌尿系统肿瘤及其他实体瘤患者中的 Ib/II 期临床研究",
+      "officialTitle": "BL-M08D1 在局部晚期或转移性泌尿系统肿瘤及其他实体瘤患者中的 Ib/II 期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "局部晚期或转移性尿路上皮癌、肾癌、阴茎癌、前列腺癌等泌尿系统肿瘤及其他实体瘤"
+      ],
+      "keywords": [
+        "注射用BL-M08D1"
+      ],
+      "interventions": [
+        {
+          "name": "注射用BL-M08D1",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "BL-M08D1 在局部晚期或转移性泌尿系统肿瘤及其他实体瘤患者中的 Ib/II 期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264547",
+      "plainSummary": "NMPA 公开登记：注射用BL-M08D1；适应症：局部晚期或转移性尿路上皮癌、肾癌、阴茎癌、前列腺癌等泌尿系统肿瘤及其他实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264539",
+      "identifiers": {
+        "nmpa": "CTR20264539"
+      },
+      "briefTitle": "Sac-TMT+MK-3475A联合CRT对比单独放化疗（CRT）用于MIBC试验参与者的保膀胱治疗",
+      "officialTitle": "Sac-TMT+MK-3475A联合CRT对比单独放化疗（CRT）用于MIBC试验参与者的保膀胱治疗",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "膀胱癌"
+      ],
+      "keywords": [
+        "注射用MK-2870"
+      ],
+      "interventions": [
+        {
+          "name": "注射用MK-2870",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "Sac-TMT+MK-3475A联合CRT对比单独放化疗（CRT）用于MIBC试验参与者的保膀胱治疗"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264539",
+      "plainSummary": "NMPA 公开登记：注射用MK-2870；适应症：膀胱癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264537",
+      "identifiers": {
+        "nmpa": "CTR20264537"
+      },
+      "briefTitle": "试验通俗题目 华卟啉钠光动力疗法治疗HSIL患者的I期研究",
+      "officialTitle": "试验通俗题目 华卟啉钠光动力疗法治疗HSIL患者的I期研究",
+      "statusCode": "RECRUITING",
+      "statusLabel": "招募中",
+      "conditions": [
+        "宫颈高级别鳞状上皮内病变（HSIL）"
+      ],
+      "keywords": [
+        "注射用华卟啉钠"
+      ],
+      "interventions": [
+        {
+          "name": "注射用华卟啉钠",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "试验通俗题目 华卟啉钠光动力疗法治疗HSIL患者的I期研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264537",
+      "plainSummary": "NMPA 公开登记：注射用华卟啉钠；适应症：宫颈高级别鳞状上皮内病变（HSIL）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264533",
+      "identifiers": {
+        "nmpa": "CTR20264533"
+      },
+      "briefTitle": "GFS202A对比安慰剂治疗晚期结直肠癌伴恶病质患者的II期临床研究",
+      "officialTitle": "GFS202A对比安慰剂治疗晚期结直肠癌伴恶病质患者的II期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "结直肠癌伴恶病质"
+      ],
+      "keywords": [
+        "GFS202A注射液"
+      ],
+      "interventions": [
+        {
+          "name": "GFS202A注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "GFS202A对比安慰剂治疗晚期结直肠癌伴恶病质患者的II期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264533",
+      "plainSummary": "NMPA 公开登记：GFS202A注射液；适应症：结直肠癌伴恶病质。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264515",
+      "identifiers": {
+        "nmpa": "CTR20264515"
+      },
+      "briefTitle": "一项评估三特异性 T 细胞衔接抗体BG-T0050 在 DLBCL 及其他侵袭性 B 细胞恶性肿瘤患者中的安全性和作用机制的研究",
+      "officialTitle": "一项评估三特异性 T 细胞衔接抗体BG-T0050 在 DLBCL 及其他侵袭性 B 细胞恶性肿瘤患者中的安全性和作用机制的研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "弥漫性大B细胞淋巴瘤和其他侵袭性B细胞恶性肿瘤"
+      ],
+      "keywords": [
+        "BG-T0050"
+      ],
+      "interventions": [
+        {
+          "name": "BG-T0050",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评估三特异性 T 细胞衔接抗体BG-T0050 在 DLBCL 及其他侵袭性 B 细胞恶性肿瘤患者中的安全性和作用机制的研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264515",
+      "plainSummary": "NMPA 公开登记：BG-T0050；适应症：弥漫性大B细胞淋巴瘤和其他侵袭性B细胞恶性肿瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264511",
+      "identifiers": {
+        "nmpa": "CTR20264511"
+      },
+      "briefTitle": "HL40626S片中国I期临床研究",
+      "officialTitle": "HL40626S片中国I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "银屑病"
+      ],
+      "keywords": [
+        "HL40626S片"
+      ],
+      "interventions": [
+        {
+          "name": "HL40626S片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HL40626S片中国I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264511",
+      "plainSummary": "NMPA 公开登记：HL40626S片；适应症：银屑病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264510",
+      "identifiers": {
+        "nmpa": "CTR20264510"
+      },
+      "briefTitle": "PG-033 片在神经性皮炎伴随的中、重度瘙痒试验参与者中的安全性、有效性及药代动力学特征的临床研究",
+      "officialTitle": "PG-033 片在神经性皮炎伴随的中、重度瘙痒试验参与者中的安全性、有效性及药代动力学特征的临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "神经性皮炎伴随的中、重度瘙痒"
+      ],
+      "keywords": [
+        "PG-033片"
+      ],
+      "interventions": [
+        {
+          "name": "PG-033片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "PG-033 片在神经性皮炎伴随的中、重度瘙痒试验参与者中的安全性、有效性及药代动力学特征的临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264510",
+      "plainSummary": "NMPA 公开登记：PG-033片；适应症：神经性皮炎伴随的中、重度瘙痒。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264491",
+      "identifiers": {
+        "nmpa": "CTR20264491"
+      },
+      "briefTitle": "盐酸沙格雷酯颗粒生物等效性试验",
+      "officialTitle": "盐酸沙格雷酯颗粒生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "改善慢性动脉闭塞症所引起的溃疡、疼痛以及冷感等缺血性诸症状。"
+      ],
+      "keywords": [
+        "盐酸沙格雷酯颗粒"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸沙格雷酯颗粒",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸沙格雷酯颗粒生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264491",
+      "plainSummary": "NMPA 公开登记：盐酸沙格雷酯颗粒；适应症：改善慢性动脉闭塞症所引起的溃疡、疼痛以及冷感等缺血性诸症状。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264488",
+      "identifiers": {
+        "nmpa": "CTR20264488"
+      },
+      "briefTitle": "一项在健康试验参与者中评估CZ028单次给药剂量递增和多次给药剂量递增的安全性、耐受性和药代动力学特征的 Ⅰ 期临床试验",
+      "officialTitle": "一项在健康试验参与者中评估CZ028单次给药剂量递增和多次给药剂量递增的安全性、耐受性和药代动力学特征的 Ⅰ 期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于哮喘中重度急性发作的治疗"
+      ],
+      "keywords": [
+        "CZ028"
+      ],
+      "interventions": [
+        {
+          "name": "CZ028",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在健康试验参与者中评估CZ028单次给药剂量递增和多次给药剂量递增的安全性、耐受性和药代动力学特征的 Ⅰ 期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264488",
+      "plainSummary": "NMPA 公开登记：CZ028；适应症：用于哮喘中重度急性发作的治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264483",
+      "identifiers": {
+        "nmpa": "CTR20264483"
+      },
+      "briefTitle": "[14C]AK3280在中国健康成年男性试验参与者中的单中心、非随机、开放、单次给药的物质平衡研究",
+      "officialTitle": "[14C]AK3280在中国健康成年男性试验参与者中的单中心、非随机、开放、单次给药的物质平衡研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "特发性肺纤维化"
+      ],
+      "keywords": [
+        "AK3280片"
+      ],
+      "interventions": [
+        {
+          "name": "AK3280片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "[14C]AK3280在中国健康成年男性试验参与者中的单中心、非随机、开放、单次给药的物质平衡研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264483",
+      "plainSummary": "NMPA 公开登记：AK3280片；适应症：特发性肺纤维化。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264481",
+      "identifiers": {
+        "nmpa": "CTR20264481"
+      },
+      "briefTitle": "KN5501细胞注射液治疗原发性干燥综合征Ⅰ期临床试验",
+      "officialTitle": "KN5501细胞注射液治疗原发性干燥综合征Ⅰ期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "原发性干燥综合征"
+      ],
+      "keywords": [
+        "KN5501细胞注射液"
+      ],
+      "interventions": [
+        {
+          "name": "KN5501细胞注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "KN5501细胞注射液治疗原发性干燥综合征Ⅰ期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE1",
+      "developmentStageLabel": "Ⅰ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264481",
+      "plainSummary": "NMPA 公开登记：KN5501细胞注射液；适应症：原发性干燥综合征。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
