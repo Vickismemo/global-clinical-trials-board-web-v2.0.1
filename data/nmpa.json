@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T21:42:06Z",
-  "sourceProcessedAt": "2026-12-01T21:42:06Z",
+  "generatedAt": "2026-12-04T04:38:30Z",
+  "sourceProcessedAt": "2026-12-04T04:38:30Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 427,
+  "recordCount": 445,
   "records": [
     {
       "id": "CTR20260083",
@@ -15372,6 +15372,654 @@
       "developmentStageLabel": "Ⅰ期",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264481",
       "plainSummary": "NMPA 公开登记：KN5501细胞注射液；适应症：原发性干燥综合征。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264604",
+      "identifiers": {
+        "nmpa": "CTR20264604"
+      },
+      "briefTitle": "一项评价MIL62注射液治疗全身型重症肌无力有效性和安全性的Ⅲ期临床研究",
+      "officialTitle": "一项评价MIL62注射液治疗全身型重症肌无力有效性和安全性的Ⅲ期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "乙酰胆碱受体（AChR）抗体阳性或肌肉特异性酪氨酸激酶（MuSK）抗体阳性的全身型重症肌无力（gMG）"
+      ],
+      "keywords": [
+        "MIL62注射液"
+      ],
+      "interventions": [
+        {
+          "name": "MIL62注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评价MIL62注射液治疗全身型重症肌无力有效性和安全性的Ⅲ期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE3",
+      "developmentStageLabel": "Ⅲ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264604",
+      "plainSummary": "NMPA 公开登记：MIL62注射液；适应症：乙酰胆碱受体（AChR）抗体阳性或肌肉特异性酪氨酸激酶（MuSK）抗体阳性的全身型重症肌无力（gMG）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264600",
+      "identifiers": {
+        "nmpa": "CTR20264600"
+      },
+      "briefTitle": "评估LK101注射液在晚期实体瘤患者中有效性和安全性的II期临床试验",
+      "officialTitle": "评估LK101注射液在晚期实体瘤患者中有效性和安全性的II期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期实体瘤"
+      ],
+      "keywords": [
+        "LK101注射液"
+      ],
+      "interventions": [
+        {
+          "name": "LK101注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估LK101注射液在晚期实体瘤患者中有效性和安全性的II期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264600",
+      "plainSummary": "NMPA 公开登记：LK101注射液；适应症：晚期实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264597",
+      "identifiers": {
+        "nmpa": "CTR20264597"
+      },
+      "briefTitle": "厄贝沙坦氢氯噻嗪片空腹人体生物等效性试验",
+      "officialTitle": "厄贝沙坦氢氯噻嗪片空腹人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于治疗原发性高血压。 该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。"
+      ],
+      "keywords": [
+        "厄贝沙坦氢氯噻嗪片"
+      ],
+      "interventions": [
+        {
+          "name": "厄贝沙坦氢氯噻嗪片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "厄贝沙坦氢氯噻嗪片空腹人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264597",
+      "plainSummary": "NMPA 公开登记：厄贝沙坦氢氯噻嗪片；适应症：用于治疗原发性高血压。 该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264593",
+      "identifiers": {
+        "nmpa": "CTR20264593"
+      },
+      "briefTitle": "依托考昔片人体生物等效性研究",
+      "officialTitle": "依托考昔片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "1.治疗骨关节炎急性期和慢性期的症状和体征；2.治疗急性痛风性关节炎3.治疗原发性痛经。处方选择性环氧化酶-2抑制剂应基于对个体患者风险的全面评估。"
+      ],
+      "keywords": [
+        "依托考昔片"
+      ],
+      "interventions": [
+        {
+          "name": "依托考昔片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "依托考昔片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264593",
+      "plainSummary": "NMPA 公开登记：依托考昔片；适应症：1.治疗骨关节炎急性期和慢性期的症状和体征；2.治疗急性痛风性关节炎3.治疗原发性痛经。处方选择性环氧化酶-2抑制剂应基于对个体患者风险的全面评估。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264592",
+      "identifiers": {
+        "nmpa": "CTR20264592"
+      },
+      "briefTitle": "一项在服用口服降糖药后血糖仍控制不佳的2型糖尿病参与者中，比较enicepatide与替尔泊肽效果的临床研究",
+      "officialTitle": "一项在服用口服降糖药后血糖仍控制不佳的2型糖尿病参与者中，比较enicepatide与替尔泊肽效果的临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "2型糖尿病"
+      ],
+      "keywords": [
+        "RO7795068注射液"
+      ],
+      "interventions": [
+        {
+          "name": "RO7795068注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在服用口服降糖药后血糖仍控制不佳的2型糖尿病参与者中，比较enicepatide与替尔泊肽效果的临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264592",
+      "plainSummary": "NMPA 公开登记：RO7795068注射液；适应症：2型糖尿病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264586",
+      "identifiers": {
+        "nmpa": "CTR20264586"
+      },
+      "briefTitle": "硫酸氢氯吡格雷片的生物等效性试验",
+      "officialTitle": "硫酸氢氯吡格雷片的生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "氯吡格雷用于以下患者的动脉粥样硬化血栓形成事件的二级预防： ●近期心肌梗死患者（从几天到小于35天），近期缺血性卒中患者（从7天到小于6个月）或确诊外周动脉性疾病的患者。 ●急性冠脉综合征的患者 ‐非ST段抬高型急性冠脉综合征（包括不稳定性心绞痛或非Q波心肌梗死），包括经皮冠状动脉介入术后置入支架的患者，与阿司匹林合用。 ‐用于ST段抬高型急性冠脉综合征患者，与阿司匹林联合，可在经皮冠状动脉介入治疗（包括术后置入支架的患者）或在溶栓治疗中使用。"
+      ],
+      "keywords": [
+        "硫酸氢氯吡格雷片"
+      ],
+      "interventions": [
+        {
+          "name": "硫酸氢氯吡格雷片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "硫酸氢氯吡格雷片的生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264586",
+      "plainSummary": "NMPA 公开登记：硫酸氢氯吡格雷片；适应症：氯吡格雷用于以下患者的动脉粥样硬化血栓形成事件的二级预防： ●近期心肌梗死患者（从几天到小于35天），近期缺血性卒中患者（从7天到小于6个月）或确诊外周动脉性疾病的患者。 ●急性冠脉综合征的患者 ‐非ST段抬高型急性冠脉综合征（包括不稳定性心绞痛或非Q波心肌梗死），包括经皮冠状动脉介入术后置入支架的患者，与阿司匹林合用。 ‐用于ST段抬高型急性冠脉综合征患者，与阿司匹林联合，可在经皮冠状动脉介入治疗（包括术后置入支架的患者）或在溶栓治疗中使用。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264580",
+      "identifiers": {
+        "nmpa": "CTR20264580"
+      },
+      "briefTitle": "MK-2010治疗晚期实体瘤",
+      "officialTitle": "MK-2010治疗晚期实体瘤",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期实体瘤"
+      ],
+      "keywords": [
+        "MK-2010注射液"
+      ],
+      "interventions": [
+        {
+          "name": "MK-2010注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "MK-2010治疗晚期实体瘤"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264580",
+      "plainSummary": "NMPA 公开登记：MK-2010注射液；适应症：晚期实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264579",
+      "identifiers": {
+        "nmpa": "CTR20264579"
+      },
+      "briefTitle": "评价玻璃体腔注射LX111在RVO-ME中的安全性和有效性的多中心、多阶段临床研究",
+      "officialTitle": "评价玻璃体腔注射LX111在RVO-ME中的安全性和有效性的多中心、多阶段临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "视网膜静脉阻塞继发黄斑水肿"
+      ],
+      "keywords": [
+        "LX111注射液"
+      ],
+      "interventions": [
+        {
+          "name": "LX111注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价玻璃体腔注射LX111在RVO-ME中的安全性和有效性的多中心、多阶段临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264579",
+      "plainSummary": "NMPA 公开登记：LX111注射液；适应症：视网膜静脉阻塞继发黄斑水肿。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264576",
+      "identifiers": {
+        "nmpa": "CTR20264576"
+      },
+      "briefTitle": "注射用SR001与氢化泼尼松注射液在健康受试者中的药代动力学比对试验",
+      "officialTitle": "注射用SR001与氢化泼尼松注射液在健康受试者中的药代动力学比对试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "含：1.内科/儿科；2.外科；3.骨科;4.眼科;5.耳鼻喉科;6.皮肤科邻域，详见附件"
+      ],
+      "keywords": [
+        "注射用SR001"
+      ],
+      "interventions": [
+        {
+          "name": "注射用SR001",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "注射用SR001与氢化泼尼松注射液在健康受试者中的药代动力学比对试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264576",
+      "plainSummary": "NMPA 公开登记：注射用SR001；适应症：含：1.内科/儿科；2.外科；3.骨科;4.眼科;5.耳鼻喉科;6.皮肤科邻域，详见附件。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264572",
+      "identifiers": {
+        "nmpa": "CTR20264572"
+      },
+      "briefTitle": "阿贝西利片人体生物等效性研究",
+      "officialTitle": "阿贝西利片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "早期乳腺癌、局部晚期或转移性乳腺癌、与芳香化酶抑制剂联合使用作为绝经后女性患者的初始内分泌治疗、与氟维司群联合用于既往曾接受内分泌治疗后出现疾病进展的患者"
+      ],
+      "keywords": [
+        "阿贝西利片"
+      ],
+      "interventions": [
+        {
+          "name": "阿贝西利片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "阿贝西利片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264572",
+      "plainSummary": "NMPA 公开登记：阿贝西利片；适应症：早期乳腺癌、局部晚期或转移性乳腺癌、与芳香化酶抑制剂联合使用作为绝经后女性患者的初始内分泌治疗、与氟维司群联合用于既往曾接受内分泌治疗后出现疾病进展的患者。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264567",
+      "identifiers": {
+        "nmpa": "CTR20264567"
+      },
+      "briefTitle": "一项在肺高血压母研究中接受研究药物给药的受试者中进行长期随访的前瞻性、开放标签、平台研究。干预特定附录B副标题：一项在肺高血压母研究中使用口服司来帕格的受试者中进行长期随访的前瞻性、开放标签、平台研究。",
+      "officialTitle": "一项在肺高血压母研究中接受研究药物给药的受试者中进行长期随访的前瞻性、开放标签、平台研究。干预特定附录B副标题：一项在肺高血压母研究中使用口服司来帕格的受试者中进行长期随访的前瞻性、开放标签、平台研究。",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "肺高血压"
+      ],
+      "keywords": [
+        "司来帕格片"
+      ],
+      "interventions": [
+        {
+          "name": "司来帕格片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在肺高血压母研究中接受研究药物给药的受试者中进行长期随访的前瞻性、开放标签、平台研究。干预特定附录B副标题：一项在肺高血压母研究中使用口服司来帕格的受试者中进行长期随访的前瞻性、开放标签、平台研究。"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264567",
+      "plainSummary": "NMPA 公开登记：司来帕格片；适应症：肺高血压。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264562",
+      "identifiers": {
+        "nmpa": "CTR20264562"
+      },
+      "briefTitle": "评价单次口服XY03-EA片对中国健康试验参与者心脏QTc间期影响的I期临床研究",
+      "officialTitle": "评价单次口服XY03-EA片对中国健康试验参与者心脏QTc间期影响的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "急性缺血性脑卒中"
+      ],
+      "keywords": [
+        "XY03-EA片"
+      ],
+      "interventions": [
+        {
+          "name": "XY03-EA片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价单次口服XY03-EA片对中国健康试验参与者心脏QTc间期影响的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264562",
+      "plainSummary": "NMPA 公开登记：XY03-EA片；适应症：急性缺血性脑卒中。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264557",
+      "identifiers": {
+        "nmpa": "CTR20264557"
+      },
+      "briefTitle": "HRL1101散II期临床研究",
+      "officialTitle": "HRL1101散II期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "拟用于慢性肾病高磷血症"
+      ],
+      "keywords": [
+        "HRL1101散"
+      ],
+      "interventions": [
+        {
+          "name": "HRL1101散",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HRL1101散II期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264557",
+      "plainSummary": "NMPA 公开登记：HRL1101散；适应症：拟用于慢性肾病高磷血症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264555",
+      "identifiers": {
+        "nmpa": "CTR20264555"
+      },
+      "briefTitle": "流感病毒裂解疫苗真实世界研究检测阴性病例对照研究设计方案",
+      "officialTitle": "流感病毒裂解疫苗真实世界研究检测阴性病例对照研究设计方案",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "接种本品后，可刺激机体产生抗流感病毒的免疫力；用于预防疫苗相关型别的流感病毒引起的流行性感冒。"
+      ],
+      "keywords": [
+        "流感病毒裂解疫苗"
+      ],
+      "interventions": [
+        {
+          "name": "流感病毒裂解疫苗",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "流感病毒裂解疫苗真实世界研究检测阴性病例对照研究设计方案"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264555",
+      "plainSummary": "NMPA 公开登记：流感病毒裂解疫苗；适应症：接种本品后，可刺激机体产生抗流感病毒的免疫力；用于预防疫苗相关型别的流感病毒引起的流行性感冒。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264552",
+      "identifiers": {
+        "nmpa": "CTR20264552"
+      },
+      "briefTitle": "在皮质类固醇治疗失败的原发性免疫性血小板减少症儿童患者中评估VAY736联合艾曲泊帕的研究",
+      "officialTitle": "在皮质类固醇治疗失败的原发性免疫性血小板减少症儿童患者中评估VAY736联合艾曲泊帕的研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "儿童原发性免疫性血小板减少症"
+      ],
+      "keywords": [
+        "VAY736注射液"
+      ],
+      "interventions": [
+        {
+          "name": "VAY736注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "在皮质类固醇治疗失败的原发性免疫性血小板减少症儿童患者中评估VAY736联合艾曲泊帕的研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264552",
+      "plainSummary": "NMPA 公开登记：VAY736注射液；适应症：儿童原发性免疫性血小板减少症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264551",
+      "identifiers": {
+        "nmpa": "CTR20264551"
+      },
+      "briefTitle": "乙磺酸尼达尼布软胶囊人体生物等效性试验",
+      "officialTitle": "乙磺酸尼达尼布软胶囊人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于特发性肺纤维化（IPF）。 用于系统性硬化病相关间质性肺疾病（SSc-ILD）。 用于具有进行性表型的慢性纤维化性间质性肺疾病。"
+      ],
+      "keywords": [
+        "乙磺酸尼达尼布软胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "乙磺酸尼达尼布软胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "乙磺酸尼达尼布软胶囊人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264551",
+      "plainSummary": "NMPA 公开登记：乙磺酸尼达尼布软胶囊；适应症：用于特发性肺纤维化（IPF）。 用于系统性硬化病相关间质性肺疾病（SSc-ILD）。 用于具有进行性表型的慢性纤维化性间质性肺疾病。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264550",
+      "identifiers": {
+        "nmpa": "CTR20264550"
+      },
+      "briefTitle": "ZX1305滴眼液在中国健康研究参与者中的局部药代动力学研究",
+      "officialTitle": "ZX1305滴眼液在中国健康研究参与者中的局部药代动力学研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "神经营养性角膜炎"
+      ],
+      "keywords": [
+        "重组人神经生长因子滴眼液"
+      ],
+      "interventions": [
+        {
+          "name": "重组人神经生长因子滴眼液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "ZX1305滴眼液在中国健康研究参与者中的局部药代动力学研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264550",
+      "plainSummary": "NMPA 公开登记：重组人神经生长因子滴眼液；适应症：神经营养性角膜炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264545",
+      "identifiers": {
+        "nmpa": "CTR20264545"
+      },
+      "briefTitle": "依普利酮片在健康试验参与者中的生物等效性正式试验",
+      "officialTitle": "依普利酮片在健康试验参与者中的生物等效性正式试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "高血压 正在接受血管紧张素转换酶抑制剂、血管紧张素Ⅱ受体拮抗剂、β受体阻滞剂、利尿剂等基础治疗的慢性心力衰竭患者。"
+      ],
+      "keywords": [
+        "依普利酮片"
+      ],
+      "interventions": [
+        {
+          "name": "依普利酮片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "依普利酮片在健康试验参与者中的生物等效性正式试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264545",
+      "plainSummary": "NMPA 公开登记：依普利酮片；适应症：高血压 正在接受血管紧张素转换酶抑制剂、血管紧张素Ⅱ受体拮抗剂、β受体阻滞剂、利尿剂等基础治疗的慢性心力衰竭患者。。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
