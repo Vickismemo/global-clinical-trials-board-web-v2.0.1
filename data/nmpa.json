@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T04:38:30Z",
-  "sourceProcessedAt": "2026-12-04T04:38:30Z",
+  "generatedAt": "2026-12-05T12:21:25Z",
+  "sourceProcessedAt": "2026-12-05T12:21:25Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 445,
+  "recordCount": 452,
   "records": [
     {
       "id": "CTR20260083",
@@ -1272,8 +1272,8 @@
       },
       "briefTitle": "高剂量康柏西普眼用注射液治疗nAMD的Ⅲ期临床试验",
       "officialTitle": "高剂量康柏西普眼用注射液治疗nAMD的Ⅲ期临床试验",
-      "statusCode": "RECRUITING",
-      "statusLabel": "招募中",
+      "statusCode": "ACTIVE_NOT_RECRUITING",
+      "statusLabel": "进行中，不再招募",
       "conditions": [
         "新生血管性（湿性）年龄相关性黄斑变性（nAMD）"
       ],
@@ -16020,6 +16020,258 @@
       "developmentStageLabel": "BE 生物等效性试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264545",
       "plainSummary": "NMPA 公开登记：依普利酮片；适应症：高血压 正在接受血管紧张素转换酶抑制剂、血管紧张素Ⅱ受体拮抗剂、β受体阻滞剂、利尿剂等基础治疗的慢性心力衰竭患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264621",
+      "identifiers": {
+        "nmpa": "CTR20264621"
+      },
+      "briefTitle": "四烯甲萘醌软胶囊生物等效性试验",
+      "officialTitle": "四烯甲萘醌软胶囊生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "提高骨质疏松症患者的骨量。"
+      ],
+      "keywords": [
+        "四烯甲萘醌软胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "四烯甲萘醌软胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "四烯甲萘醌软胶囊生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264621",
+      "plainSummary": "NMPA 公开登记：四烯甲萘醌软胶囊；适应症：提高骨质疏松症患者的骨量。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264620",
+      "identifiers": {
+        "nmpa": "CTR20264620"
+      },
+      "briefTitle": "依巴斯汀片在健康试验参与者中空腹与餐后条件下开放、随机、单次给药、两制剂、两序列、两周期交叉设计生物等效性试验",
+      "officialTitle": "依巴斯汀片在健康试验参与者中空腹与餐后条件下开放、随机、单次给药、两制剂、两序列、两周期交叉设计生物等效性试验",
+      "statusCode": "ACTIVE_NOT_RECRUITING",
+      "statusLabel": "进行中，不再招募",
+      "conditions": [
+        "适用于伴有或不伴有过敏性结膜炎的过敏性鼻炎（季节性和常年性）及慢性特发性荨麻疹的对症治疗。"
+      ],
+      "keywords": [
+        "依巴斯汀片"
+      ],
+      "interventions": [
+        {
+          "name": "依巴斯汀片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "依巴斯汀片在健康试验参与者中空腹与餐后条件下开放、随机、单次给药、两制剂、两序列、两周期交叉设计生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264620",
+      "plainSummary": "NMPA 公开登记：依巴斯汀片；适应症：适用于伴有或不伴有过敏性结膜炎的过敏性鼻炎（季节性和常年性）及慢性特发性荨麻疹的对症治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264615",
+      "identifiers": {
+        "nmpa": "CTR20264615"
+      },
+      "briefTitle": "评估YM-101滴眼液在健康成人参与者中的安全性、耐受性和药代动力学特征的I期临床研究",
+      "officialTitle": "评估YM-101滴眼液在健康成人参与者中的安全性、耐受性和药代动力学特征的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "干眼症"
+      ],
+      "keywords": [
+        "YM-101滴眼液"
+      ],
+      "interventions": [
+        {
+          "name": "YM-101滴眼液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估YM-101滴眼液在健康成人参与者中的安全性、耐受性和药代动力学特征的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264615",
+      "plainSummary": "NMPA 公开登记：YM-101滴眼液；适应症：干眼症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264610",
+      "identifiers": {
+        "nmpa": "CTR20264610"
+      },
+      "briefTitle": "阿昔替尼片人体生物等效性研究",
+      "officialTitle": "阿昔替尼片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "阿昔替尼用于既往接受过一种酪氨酸激酶抑制剂或细胞因子治疗失败的进展期肾细胞癌（RCC）的成人患者。 阿昔替尼联合特瑞普利单抗用于中高危的不可切除或转移性肾细胞癌患者的一线治疗。"
+      ],
+      "keywords": [
+        "阿昔替尼片"
+      ],
+      "interventions": [
+        {
+          "name": "阿昔替尼片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "阿昔替尼片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264610",
+      "plainSummary": "NMPA 公开登记：阿昔替尼片；适应症：阿昔替尼用于既往接受过一种酪氨酸激酶抑制剂或细胞因子治疗失败的进展期肾细胞癌（RCC）的成人患者。 阿昔替尼联合特瑞普利单抗用于中高危的不可切除或转移性肾细胞癌患者的一线治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264582",
+      "identifiers": {
+        "nmpa": "CTR20264582"
+      },
+      "briefTitle": "评价玻璃酸钠滴眼液（0.2%）治疗干眼症的有效性和安全性",
+      "officialTitle": "评价玻璃酸钠滴眼液（0.2%）治疗干眼症的有效性和安全性",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "干眼症"
+      ],
+      "keywords": [
+        "玻璃酸钠滴眼液"
+      ],
+      "interventions": [
+        {
+          "name": "玻璃酸钠滴眼液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价玻璃酸钠滴眼液（0.2%）治疗干眼症的有效性和安全性"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264582",
+      "plainSummary": "NMPA 公开登记：玻璃酸钠滴眼液；适应症：干眼症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264571",
+      "identifiers": {
+        "nmpa": "CTR20264571"
+      },
+      "briefTitle": "HS-10501片在超重和肥胖参与者中有效性和安全性III期临床研究",
+      "officialTitle": "HS-10501片在超重和肥胖参与者中有效性和安全性III期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "超重和肥胖"
+      ],
+      "keywords": [
+        "HS-10501片"
+      ],
+      "interventions": [
+        {
+          "name": "HS-10501片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HS-10501片在超重和肥胖参与者中有效性和安全性III期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE3",
+      "developmentStageLabel": "Ⅲ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264571",
+      "plainSummary": "NMPA 公开登记：HS-10501片；适应症：超重和肥胖。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264564",
+      "identifiers": {
+        "nmpa": "CTR20264564"
+      },
+      "briefTitle": "IBI3002治疗季节性过敏性鼻炎的Ⅱ期研究",
+      "officialTitle": "IBI3002治疗季节性过敏性鼻炎的Ⅱ期研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "季节性过敏性鼻炎"
+      ],
+      "keywords": [
+        "IBI3002"
+      ],
+      "interventions": [
+        {
+          "name": "IBI3002",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "IBI3002治疗季节性过敏性鼻炎的Ⅱ期研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264564",
+      "plainSummary": "NMPA 公开登记：IBI3002；适应症：季节性过敏性鼻炎。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
