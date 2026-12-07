@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T12:18:23Z",
-  "sourceProcessedAt": "2026-12-06T12:18:23Z",
+  "generatedAt": "2026-12-07T13:56:14Z",
+  "sourceProcessedAt": "2026-12-07T13:56:14Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 452,
+  "recordCount": 463,
   "records": [
     {
       "id": "CTR20260083",
@@ -16272,6 +16272,402 @@
       "developmentStageLabel": "Ⅱ期",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264564",
       "plainSummary": "NMPA 公开登记：IBI3002；适应症：季节性过敏性鼻炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264636",
+      "identifiers": {
+        "nmpa": "CTR20264636"
+      },
+      "briefTitle": "洛布替尼对比匹妥布替尼治疗共价BTK抑制剂经治的复发/难治性慢性淋巴细胞白血病/小淋巴细胞淋巴瘤（CLL/SLL）的全球多中心临床研究",
+      "officialTitle": "洛布替尼对比匹妥布替尼治疗共价BTK抑制剂经治的复发/难治性慢性淋巴细胞白血病/小淋巴细胞淋巴瘤（CLL/SLL）的全球多中心临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "慢性淋巴细胞白血病/小淋巴细胞淋巴瘤（CLL/SLL）"
+      ],
+      "keywords": [
+        "LP-168片"
+      ],
+      "interventions": [
+        {
+          "name": "LP-168片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "洛布替尼对比匹妥布替尼治疗共价BTK抑制剂经治的复发/难治性慢性淋巴细胞白血病/小淋巴细胞淋巴瘤（CLL/SLL）的全球多中心临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264636",
+      "plainSummary": "NMPA 公开登记：LP-168片；适应症：慢性淋巴细胞白血病/小淋巴细胞淋巴瘤（CLL/SLL）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264635",
+      "identifiers": {
+        "nmpa": "CTR20264635"
+      },
+      "briefTitle": "拉米夫定替诺福韦片（300mg/300mg）空腹人体生物等效性研究",
+      "officialTitle": "拉米夫定替诺福韦片（300mg/300mg）空腹人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于与其他抗逆转录病毒药物联合使用，用于治疗18岁以上成人的HIV-1感染"
+      ],
+      "keywords": [
+        "拉米夫定替诺福韦片"
+      ],
+      "interventions": [
+        {
+          "name": "拉米夫定替诺福韦片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "拉米夫定替诺福韦片（300mg/300mg）空腹人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264635",
+      "plainSummary": "NMPA 公开登记：拉米夫定替诺福韦片；适应症：适用于与其他抗逆转录病毒药物联合使用，用于治疗18岁以上成人的HIV-1感染。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264632",
+      "identifiers": {
+        "nmpa": "CTR20264632"
+      },
+      "briefTitle": "一项在重度哮喘患者中探索研究药物Tilrekimig的研究",
+      "officialTitle": "一项在重度哮喘患者中探索研究药物Tilrekimig的研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "哮喘"
+      ],
+      "keywords": [
+        "Tilrekimig注射液"
+      ],
+      "interventions": [
+        {
+          "name": "Tilrekimig注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在重度哮喘患者中探索研究药物Tilrekimig的研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264632",
+      "plainSummary": "NMPA 公开登记：Tilrekimig注射液；适应症：哮喘。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264627",
+      "identifiers": {
+        "nmpa": "CTR20264627"
+      },
+      "briefTitle": "SYHX1901片DDI I期临床研究",
+      "officialTitle": "SYHX1901片DDI I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "银屑病"
+      ],
+      "keywords": [
+        "SYHX1901片"
+      ],
+      "interventions": [
+        {
+          "name": "SYHX1901片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "SYHX1901片DDI I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE1",
+      "developmentStageLabel": "Ⅰ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264627",
+      "plainSummary": "NMPA 公开登记：SYHX1901片；适应症：银屑病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264624",
+      "identifiers": {
+        "nmpa": "CTR20264624"
+      },
+      "briefTitle": "[14C]SYH2085在中国成年健康参与者体内的物质平衡临床试验",
+      "officialTitle": "[14C]SYH2085在中国成年健康参与者体内的物质平衡临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "成人及12岁以上青少年单纯性甲型和乙型流感患者"
+      ],
+      "keywords": [
+        "SYH2085片"
+      ],
+      "interventions": [
+        {
+          "name": "SYH2085片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "[14C]SYH2085在中国成年健康参与者体内的物质平衡临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264624",
+      "plainSummary": "NMPA 公开登记：SYH2085片；适应症：成人及12岁以上青少年单纯性甲型和乙型流感患者。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264623",
+      "identifiers": {
+        "nmpa": "CTR20264623"
+      },
+      "briefTitle": "DS-3939a用于实体瘤参与者的Ib/II期主研究方案",
+      "officialTitle": "DS-3939a用于实体瘤参与者的Ib/II期主研究方案",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "实体瘤"
+      ],
+      "keywords": [
+        "DS-3939a"
+      ],
+      "interventions": [
+        {
+          "name": "DS-3939a",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "DS-3939a用于实体瘤参与者的Ib/II期主研究方案"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264623",
+      "plainSummary": "NMPA 公开登记：DS-3939a；适应症：实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264622",
+      "identifiers": {
+        "nmpa": "CTR20264622"
+      },
+      "briefTitle": "VIR-5500（AMX-500）治疗前列腺癌的安全性、药代动力学（PK）和初步有效性",
+      "officialTitle": "VIR-5500（AMX-500）治疗前列腺癌的安全性、药代动力学（PK）和初步有效性",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "前列腺癌"
+      ],
+      "keywords": [
+        "注射用VIR-5500"
+      ],
+      "interventions": [
+        {
+          "name": "注射用VIR-5500",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "VIR-5500（AMX-500）治疗前列腺癌的安全性、药代动力学（PK）和初步有效性"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264622",
+      "plainSummary": "NMPA 公开登记：注射用VIR-5500；适应症：前列腺癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264617",
+      "identifiers": {
+        "nmpa": "CTR20264617"
+      },
+      "briefTitle": "盐酸氨溴索片在健康试验参与者中空腹/餐后给药条件下随机、开放、两制剂、两序列、两周期、双交叉生物等效性试验",
+      "officialTitle": "盐酸氨溴索片在健康试验参与者中空腹/餐后给药条件下随机、开放、两制剂、两序列、两周期、双交叉生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于痰液粘稠而不易咳出者"
+      ],
+      "keywords": [
+        "盐酸氨溴索片"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸氨溴索片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸氨溴索片在健康试验参与者中空腹/餐后给药条件下随机、开放、两制剂、两序列、两周期、双交叉生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264617",
+      "plainSummary": "NMPA 公开登记：盐酸氨溴索片；适应症：适用于痰液粘稠而不易咳出者。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264614",
+      "identifiers": {
+        "nmpa": "CTR20264614"
+      },
+      "briefTitle": "阿托伐他汀钙胶囊在健康试验参与者中餐后条件下开放、随机、单次给药、两制剂、两序列、四周期完全重复交叉设计生物等效性试验",
+      "officialTitle": "阿托伐他汀钙胶囊在健康试验参与者中餐后条件下开放、随机、单次给药、两制剂、两序列、四周期完全重复交叉设计生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "高胆固醇血症、冠心病"
+      ],
+      "keywords": [
+        "阿托伐他汀钙胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "阿托伐他汀钙胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "阿托伐他汀钙胶囊在健康试验参与者中餐后条件下开放、随机、单次给药、两制剂、两序列、四周期完全重复交叉设计生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264614",
+      "plainSummary": "NMPA 公开登记：阿托伐他汀钙胶囊；适应症：高胆固醇血症、冠心病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264611",
+      "identifiers": {
+        "nmpa": "CTR20264611"
+      },
+      "briefTitle": "草酸艾司西酞普兰片人体生物等效性研究",
+      "officialTitle": "草酸艾司西酞普兰片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "治疗抑郁症。治疗伴有或不伴有广场恐怖症的惊恐障碍。"
+      ],
+      "keywords": [
+        "草酸艾司西酞普兰片"
+      ],
+      "interventions": [
+        {
+          "name": "草酸艾司西酞普兰片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "草酸艾司西酞普兰片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264611",
+      "plainSummary": "NMPA 公开登记：草酸艾司西酞普兰片；适应症：治疗抑郁症。治疗伴有或不伴有广场恐怖症的惊恐障碍。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264588",
+      "identifiers": {
+        "nmpa": "CTR20264588"
+      },
+      "briefTitle": "NXT007用于A型血友病婴幼儿和儿童患者预防治疗的临床试验",
+      "officialTitle": "NXT007用于A型血友病婴幼儿和儿童患者预防治疗的临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "A型血友病"
+      ],
+      "keywords": [
+        "RO7589655注射液"
+      ],
+      "interventions": [
+        {
+          "name": "RO7589655注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "NXT007用于A型血友病婴幼儿和儿童患者预防治疗的临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264588",
+      "plainSummary": "NMPA 公开登记：RO7589655注射液；适应症：A型血友病。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
