@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T13:56:14Z",
-  "sourceProcessedAt": "2026-12-07T13:56:14Z",
+  "generatedAt": "2026-12-08T14:43:42Z",
+  "sourceProcessedAt": "2026-12-08T14:43:42Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 463,
+  "recordCount": 472,
   "records": [
     {
       "id": "CTR20260083",
@@ -16668,6 +16668,330 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264588",
       "plainSummary": "NMPA 公开登记：RO7589655注射液；适应症：A型血友病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264662",
+      "identifiers": {
+        "nmpa": "CTR20264662"
+      },
+      "briefTitle": "非布司他片在健康试验参与者中的生物等效性试验",
+      "officialTitle": "非布司他片在健康试验参与者中的生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于痛风患者高尿酸血症的长期治疗。 不推荐用于无临床症状的高尿酸血症。"
+      ],
+      "keywords": [
+        "非布司他片"
+      ],
+      "interventions": [
+        {
+          "name": "非布司他片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "非布司他片在健康试验参与者中的生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264662",
+      "plainSummary": "NMPA 公开登记：非布司他片；适应症：适用于痛风患者高尿酸血症的长期治疗。 不推荐用于无临床症状的高尿酸血症。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264657",
+      "identifiers": {
+        "nmpa": "CTR20264657"
+      },
+      "briefTitle": "SIGX2649治疗晚期实体瘤患者的安全性、耐受性、药代动力学特征和初步疗效的I/II期临床试验",
+      "officialTitle": "SIGX2649治疗晚期实体瘤患者的安全性、耐受性、药代动力学特征和初步疗效的I/II期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期实体瘤"
+      ],
+      "keywords": [
+        "SIGX2649胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "SIGX2649胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "SIGX2649治疗晚期实体瘤患者的安全性、耐受性、药代动力学特征和初步疗效的I/II期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264657",
+      "plainSummary": "NMPA 公开登记：SIGX2649胶囊；适应症：晚期实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264652",
+      "identifiers": {
+        "nmpa": "CTR20264652"
+      },
+      "briefTitle": "CG001 治疗阵发性睡眠性血红蛋白尿（PNH）患者的长期安全性和有效性试验",
+      "officialTitle": "CG001 治疗阵发性睡眠性血红蛋白尿（PNH）患者的长期安全性和有效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "阵发性睡眠性血红蛋白尿症（PNH）"
+      ],
+      "keywords": [
+        "CG001注射液"
+      ],
+      "interventions": [
+        {
+          "name": "CG001注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "CG001 治疗阵发性睡眠性血红蛋白尿（PNH）患者的长期安全性和有效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264652",
+      "plainSummary": "NMPA 公开登记：CG001注射液；适应症：阵发性睡眠性血红蛋白尿症（PNH）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264650",
+      "identifiers": {
+        "nmpa": "CTR20264650"
+      },
+      "briefTitle": "阿托伐他汀钙片人体生物等效性研究",
+      "officialTitle": "阿托伐他汀钙片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "高胆固醇血症 原发性高胆固醇血症患者，包括家族性高胆固醇血症（杂合子型）或混合型高脂血症（相当于Fredrickson分类法的IIa和IIb型）患者，如果饮食治疗和其它非药物治疗疗效不满意，应用本品可治疗其总胆固醇（Total cholesterol，TC）升高、低密度脂蛋白胆固醇（Low-density lipoprotein cholesterol，LDL-C）升高、载脂蛋白B（Apolipoprotein B，Apo B）升高和甘油三酯（Triglycerides，TG）升高。 在纯合子家族性高胆固醇血症（Homozygous familial hypercholesterolaemia，HoFH）患者，阿托伐他汀钙可与其它降脂疗法（如低密度脂蛋白血浆透析法）合用或单独使用（当无其它治疗手段时），以降低总胆固醇（TC）和低密度脂蛋白胆固醇（LDL-C）。 冠心病 冠心病或冠心病等危症（如：糖尿病，症状性动脉粥样硬化性疾病等）合并高胆固醇血症或混合型血脂异常的患者，本品适用于：降低非致死性心肌梗死的风险、降低致死性和非致死性卒中的风险、降低血管重建术的风险、降低因充血性心力衰竭而住院的风险、降低心绞痛的风险。"
+      ],
+      "keywords": [
+        "阿托伐他汀钙片"
+      ],
+      "interventions": [
+        {
+          "name": "阿托伐他汀钙片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "阿托伐他汀钙片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264650",
+      "plainSummary": "NMPA 公开登记：阿托伐他汀钙片；适应症：高胆固醇血症 原发性高胆固醇血症患者，包括家族性高胆固醇血症（杂合子型）或混合型高脂血症（相当于Fredrickson分类法的IIa和IIb型）患者，如果饮食治疗和其它非药物治疗疗效不满意，应用本品可治疗其总胆固醇（Total cholesterol，TC）升高、低密度脂蛋白胆固醇（Low-density lipoprotein cholesterol，LDL-C）升高、载脂蛋白B（Apolipoprotein B，Apo B）升高和甘油三酯（Triglycerides，TG）升高。 在纯合子家族性高胆固醇血症（Homozygous familial hypercholesterolaemia，HoFH）患者，阿托伐他汀钙可与其它降脂疗法（如低密度脂蛋白血浆透析法）合用或单独使用（当无其它治疗手段时），以降低总胆固醇（TC）和低密度脂蛋白胆固醇（LDL-C）。 冠心病 冠心病或冠心病等危症（如：糖尿病，症状性动脉粥样硬化性疾病等）合并高胆固醇血症或混合型血脂异常的患者，本品适用于：降低非致死性心肌梗死的风险、降低致死性和非致死性卒中的风险、降低血管重建术的风险、降低因充血性心力衰竭而住院的风险、降低心绞痛的风险。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264644",
+      "identifiers": {
+        "nmpa": "CTR20264644"
+      },
+      "briefTitle": "一项在肥胖或超重且不伴有2型糖尿病的受试者中评价Petrelintide效应的临床研究",
+      "officialTitle": "一项在肥胖或超重且不伴有2型糖尿病的受试者中评价Petrelintide效应的临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "超重或肥胖且不伴有2型糖尿病"
+      ],
+      "keywords": [
+        "Petrelintide"
+      ],
+      "interventions": [
+        {
+          "name": "Petrelintide",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在肥胖或超重且不伴有2型糖尿病的受试者中评价Petrelintide效应的临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264644",
+      "plainSummary": "NMPA 公开登记：Petrelintide；适应症：超重或肥胖且不伴有2型糖尿病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264642",
+      "identifiers": {
+        "nmpa": "CTR20264642"
+      },
+      "briefTitle": "艾托格列净片人体生物等效性研究",
+      "officialTitle": "艾托格列净片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "在单独使用盐酸二甲双胍血糖控制不佳时，本品可与盐酸二甲双胍联合使用，配合饮食和运动改善成人2型糖尿病患者的血糖控制。 用药限制：本品不建议用于1型糖尿病患者或者糖尿病酮症酸中毒的治疗。"
+      ],
+      "keywords": [
+        "艾托格列净片"
+      ],
+      "interventions": [
+        {
+          "name": "艾托格列净片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "艾托格列净片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264642",
+      "plainSummary": "NMPA 公开登记：艾托格列净片；适应症：在单独使用盐酸二甲双胍血糖控制不佳时，本品可与盐酸二甲双胍联合使用，配合饮食和运动改善成人2型糖尿病患者的血糖控制。 用药限制：本品不建议用于1型糖尿病患者或者糖尿病酮症酸中毒的治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264637",
+      "identifiers": {
+        "nmpa": "CTR20264637"
+      },
+      "briefTitle": "TQH3906胶囊治疗成人中重度特应性皮炎II期临床试验",
+      "officialTitle": "TQH3906胶囊治疗成人中重度特应性皮炎II期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "成人中重度特应性皮炎"
+      ],
+      "keywords": [
+        "TQH3906胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "TQH3906胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "TQH3906胶囊治疗成人中重度特应性皮炎II期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264637",
+      "plainSummary": "NMPA 公开登记：TQH3906胶囊；适应症：成人中重度特应性皮炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264625",
+      "identifiers": {
+        "nmpa": "CTR20264625"
+      },
+      "briefTitle": "［18F］F-SR031注射液在中国健康成年试验参与者中的I期临床研究",
+      "officialTitle": "［18F］F-SR031注射液在中国健康成年试验参与者中的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品拟用于实体瘤患者成纤维细胞活化蛋白（FAP）阳性病灶的正电子发射断层扫描（PET）显像"
+      ],
+      "keywords": [
+        "[18F]F-SR031注射液"
+      ],
+      "interventions": [
+        {
+          "name": "[18F]F-SR031注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "［18F］F-SR031注射液在中国健康成年试验参与者中的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264625",
+      "plainSummary": "NMPA 公开登记：[18F]F-SR031注射液；适应症：本品拟用于实体瘤患者成纤维细胞活化蛋白（FAP）阳性病灶的正电子发射断层扫描（PET）显像。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264619",
+      "identifiers": {
+        "nmpa": "CTR20264619"
+      },
+      "briefTitle": "醋酸奥曲肽片与醋酸奥曲肽缓释胶囊（MYCAPSSA®）的PK对比研究",
+      "officialTitle": "醋酸奥曲肽片与醋酸奥曲肽缓释胶囊（MYCAPSSA®）的PK对比研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "肢端肥大症"
+      ],
+      "keywords": [
+        "醋酸奥曲肽片"
+      ],
+      "interventions": [
+        {
+          "name": "醋酸奥曲肽片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "醋酸奥曲肽片与醋酸奥曲肽缓释胶囊（MYCAPSSA®）的PK对比研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264619",
+      "plainSummary": "NMPA 公开登记：醋酸奥曲肽片；适应症：肢端肥大症。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
