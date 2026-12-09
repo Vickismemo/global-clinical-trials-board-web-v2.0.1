@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T14:43:42Z",
-  "sourceProcessedAt": "2026-12-08T14:43:42Z",
+  "generatedAt": "2026-12-09T17:07:00Z",
+  "sourceProcessedAt": "2026-12-09T17:07:00Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 472,
+  "recordCount": 484,
   "records": [
     {
       "id": "CTR20260083",
@@ -16992,6 +16992,438 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264619",
       "plainSummary": "NMPA 公开登记：醋酸奥曲肽片；适应症：肢端肥大症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264693",
+      "identifiers": {
+        "nmpa": "CTR20264693"
+      },
+      "briefTitle": "比拉斯汀口崩片（10 mg）人体生物等效性试验",
+      "officialTitle": "比拉斯汀口崩片（10 mg）人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于过敏性鼻-结膜炎（季节性和常年性）以及荨麻疹的对症治疗。本品适用于2-11周岁、体重至少15 kg的儿童。"
+      ],
+      "keywords": [
+        "比拉斯汀口崩片"
+      ],
+      "interventions": [
+        {
+          "name": "比拉斯汀口崩片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "比拉斯汀口崩片（10 mg）人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264693",
+      "plainSummary": "NMPA 公开登记：比拉斯汀口崩片；适应症：用于过敏性鼻-结膜炎（季节性和常年性）以及荨麻疹的对症治疗。本品适用于2-11周岁、体重至少15 kg的儿童。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264688",
+      "identifiers": {
+        "nmpa": "CTR20264688"
+      },
+      "briefTitle": "多替诺雷片生物等效性试验",
+      "officialTitle": "多替诺雷片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于痛风伴高尿酸血症患者。"
+      ],
+      "keywords": [
+        "多替诺雷片"
+      ],
+      "interventions": [
+        {
+          "name": "多替诺雷片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "多替诺雷片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264688",
+      "plainSummary": "NMPA 公开登记：多替诺雷片；适应症：适用于痛风伴高尿酸血症患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264684",
+      "identifiers": {
+        "nmpa": "CTR20264684"
+      },
+      "briefTitle": "评估受试制剂非奈利酮片（规格：10 mg）与参比制剂非奈利酮片（Kerendia®，规格：10 mg）在健康成年试验参与者的生物等效性试验",
+      "officialTitle": "评估受试制剂非奈利酮片（规格：10 mg）与参比制剂非奈利酮片（Kerendia®，规格：10 mg）在健康成年试验参与者的生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品用于与2型糖尿病相关的慢性肾脏病成人患者（伴白蛋白尿），以降低肾小球滤过率估计值（eGFR）持续下降、终末期肾病、心血管死亡和因心力衰竭住院的风险。"
+      ],
+      "keywords": [
+        "非奈利酮片"
+      ],
+      "interventions": [
+        {
+          "name": "非奈利酮片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估受试制剂非奈利酮片（规格：10 mg）与参比制剂非奈利酮片（Kerendia®，规格：10 mg）在健康成年试验参与者的生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264684",
+      "plainSummary": "NMPA 公开登记：非奈利酮片；适应症：本品用于与2型糖尿病相关的慢性肾脏病成人患者（伴白蛋白尿），以降低肾小球滤过率估计值（eGFR）持续下降、终末期肾病、心血管死亡和因心力衰竭住院的风险。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264682",
+      "identifiers": {
+        "nmpa": "CTR20264682"
+      },
+      "briefTitle": "多替诺雷片生物等效性试验",
+      "officialTitle": "多替诺雷片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于痛风伴高尿酸血症患者"
+      ],
+      "keywords": [
+        "多替诺雷片"
+      ],
+      "interventions": [
+        {
+          "name": "多替诺雷片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "多替诺雷片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264682",
+      "plainSummary": "NMPA 公开登记：多替诺雷片；适应症：适用于痛风伴高尿酸血症患者。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264677",
+      "identifiers": {
+        "nmpa": "CTR20264677"
+      },
+      "briefTitle": "达格列净片的生物等效性试验",
+      "officialTitle": "达格列净片的生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于2型糖尿病成人患者： 单药治疗 可作为单药治疗，在饮食和运动基础上改善血糖控制。 联合治疗 当单独使用盐酸二甲双胍血糖控制不佳时，可与盐酸二甲双胍联合使用，在饮食和运动基础上改善血糖控制。 当单独使用胰岛素或胰岛素联合口服降糖药血糖控制不佳时，可与胰岛素联合使用，在饮食和运动基础上改善血糖控制。 用于心力衰竭成人患者： 降低症状性慢性心力衰竭成人患者的心血管死亡、因心力衰竭住院或心力衰竭紧急就诊的风险。 用于慢性肾脏病成人患者： 降低有进展风险的慢性肾脏病成人患者的eGFR持续下降、终末期肾病、心血管死亡和因心力衰竭而住院的风险。"
+      ],
+      "keywords": [
+        "达格列净片"
+      ],
+      "interventions": [
+        {
+          "name": "达格列净片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "达格列净片的生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264677",
+      "plainSummary": "NMPA 公开登记：达格列净片；适应症：用于2型糖尿病成人患者： 单药治疗 可作为单药治疗，在饮食和运动基础上改善血糖控制。 联合治疗 当单独使用盐酸二甲双胍血糖控制不佳时，可与盐酸二甲双胍联合使用，在饮食和运动基础上改善血糖控制。 当单独使用胰岛素或胰岛素联合口服降糖药血糖控制不佳时，可与胰岛素联合使用，在饮食和运动基础上改善血糖控制。 用于心力衰竭成人患者： 降低症状性慢性心力衰竭成人患者的心血管死亡、因心力衰竭住院或心力衰竭紧急就诊的风险。 用于慢性肾脏病成人患者： 降低有进展风险的慢性肾脏病成人患者的eGFR持续下降、终末期肾病、心血管死亡和因心力衰竭而住院的风险。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264673",
+      "identifiers": {
+        "nmpa": "CTR20264673"
+      },
+      "briefTitle": "TQB3909片在健康成年女性下的食物影响研究",
+      "officialTitle": "TQB3909片在健康成年女性下的食物影响研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "血液肿瘤"
+      ],
+      "keywords": [
+        "TQB3909片"
+      ],
+      "interventions": [
+        {
+          "name": "TQB3909片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "TQB3909片在健康成年女性下的食物影响研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264673",
+      "plainSummary": "NMPA 公开登记：TQB3909片；适应症：血液肿瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264661",
+      "identifiers": {
+        "nmpa": "CTR20264661"
+      },
+      "briefTitle": "琥珀酰明胶电解质醋酸钠注射液人体生物等效性试验。",
+      "officialTitle": "琥珀酰明胶电解质醋酸钠注射液人体生物等效性试验。",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "相对或绝对低血容量和休克的治疗。预防低血压:脊髓或硬膜外麻醉后的低血压,由于外科手术中出现严重失血。体外循环作为启动液的组成部分与晶体溶液结合的程序(例如心肺机)。"
+      ],
+      "keywords": [
+        "琥珀酰明胶电解质醋酸钠注射液"
+      ],
+      "interventions": [
+        {
+          "name": "琥珀酰明胶电解质醋酸钠注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "琥珀酰明胶电解质醋酸钠注射液人体生物等效性试验。"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264661",
+      "plainSummary": "NMPA 公开登记：琥珀酰明胶电解质醋酸钠注射液；适应症：相对或绝对低血容量和休克的治疗。预防低血压:脊髓或硬膜外麻醉后的低血压,由于外科手术中出现严重失血。体外循环作为启动液的组成部分与晶体溶液结合的程序(例如心肺机)。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264660",
+      "identifiers": {
+        "nmpa": "CTR20264660"
+      },
+      "briefTitle": "一项评价伊普可泮在补体介导性疾病患者中的长期安全性和耐受性的开放标签研究。",
+      "officialTitle": "一项评价伊普可泮在补体介导性疾病患者中的长期安全性和耐受性的开放标签研究。",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "IgA肾病（IgAN)"
+      ],
+      "keywords": [
+        "LNP023"
+      ],
+      "interventions": [
+        {
+          "name": "LNP023",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评价伊普可泮在补体介导性疾病患者中的长期安全性和耐受性的开放标签研究。"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264660",
+      "plainSummary": "NMPA 公开登记：LNP023；适应症：IgA肾病（IgAN)。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264649",
+      "identifiers": {
+        "nmpa": "CTR20264649"
+      },
+      "briefTitle": "LP-108的物质平衡研究",
+      "officialTitle": "LP-108的物质平衡研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "复发或难治性慢性淋巴细胞白血病/小淋巴细胞淋巴瘤"
+      ],
+      "keywords": [
+        "LP-108片"
+      ],
+      "interventions": [
+        {
+          "name": "LP-108片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "LP-108的物质平衡研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264649",
+      "plainSummary": "NMPA 公开登记：LP-108片；适应症：复发或难治性慢性淋巴细胞白血病/小淋巴细胞淋巴瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264646",
+      "identifiers": {
+        "nmpa": "CTR20264646"
+      },
+      "briefTitle": "CURLu177PSM0002 & ECLIPSE 中国桥接研究",
+      "officialTitle": "CURLu177PSM0002 & ECLIPSE 中国桥接研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "在转移性去势抵抗性前列腺癌（mCRPC）"
+      ],
+      "keywords": [
+        "177Lu-PSMA I&T注射液"
+      ],
+      "interventions": [
+        {
+          "name": "177Lu-PSMA I&T注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "CURLu177PSM0002 & ECLIPSE 中国桥接研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264646",
+      "plainSummary": "NMPA 公开登记：177Lu-PSMA I&T注射液；适应症：在转移性去势抵抗性前列腺癌（mCRPC）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264645",
+      "identifiers": {
+        "nmpa": "CTR20264645"
+      },
+      "briefTitle": "在健康试验参与者中评价食物对HS-10582药代动力学影响及HS-10582对阿托伐他汀钙片和瑞舒伐他汀钙片药代动力学影响的I期临床试验",
+      "officialTitle": "在健康试验参与者中评价食物对HS-10582药代动力学影响及HS-10582对阿托伐他汀钙片和瑞舒伐他汀钙片药代动力学影响的I期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "原发性高胆固醇血症和混合型血脂异常"
+      ],
+      "keywords": [
+        "HS-10582片"
+      ],
+      "interventions": [
+        {
+          "name": "HS-10582片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "在健康试验参与者中评价食物对HS-10582药代动力学影响及HS-10582对阿托伐他汀钙片和瑞舒伐他汀钙片药代动力学影响的I期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264645",
+      "plainSummary": "NMPA 公开登记：HS-10582片；适应症：原发性高胆固醇血症和混合型血脂异常。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264639",
+      "identifiers": {
+        "nmpa": "CTR20264639"
+      },
+      "briefTitle": "在中国成人伴失眠症状的抑郁症参与者中评估HS-10506有效性、安全性和耐受性的临床研究",
+      "officialTitle": "在中国成人伴失眠症状的抑郁症参与者中评估HS-10506有效性、安全性和耐受性的临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "抑郁症"
+      ],
+      "keywords": [
+        "HS-10506片"
+      ],
+      "interventions": [
+        {
+          "name": "HS-10506片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "在中国成人伴失眠症状的抑郁症参与者中评估HS-10506有效性、安全性和耐受性的临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264639",
+      "plainSummary": "NMPA 公开登记：HS-10506片；适应症：抑郁症。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
