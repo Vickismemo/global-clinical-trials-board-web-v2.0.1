@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T17:07:00Z",
-  "sourceProcessedAt": "2026-12-09T17:07:00Z",
+  "generatedAt": "2026-12-10T18:40:02Z",
+  "sourceProcessedAt": "2026-12-10T18:40:02Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 484,
+  "recordCount": 493,
   "records": [
     {
       "id": "CTR20260083",
@@ -17424,6 +17424,330 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264639",
       "plainSummary": "NMPA 公开登记：HS-10506片；适应症：抑郁症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264703",
+      "identifiers": {
+        "nmpa": "CTR20264703"
+      },
+      "briefTitle": "布瑞哌唑口崩片在健康人体空腹/餐后状态下的随机、开放、双周期、双交叉设计生物等效性试验",
+      "officialTitle": "布瑞哌唑口崩片在健康人体空腹/餐后状态下的随机、开放、双周期、双交叉设计生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "精神分裂症。抑郁状态（仅限现有治疗充分无效的情况）。阿尔茨海默型痴呆伴发的焦躁感、易激惹、兴奋引发的过度活动或攻击性言行。"
+      ],
+      "keywords": [
+        "布瑞哌唑口崩片"
+      ],
+      "interventions": [
+        {
+          "name": "布瑞哌唑口崩片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "布瑞哌唑口崩片在健康人体空腹/餐后状态下的随机、开放、双周期、双交叉设计生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264703",
+      "plainSummary": "NMPA 公开登记：布瑞哌唑口崩片；适应症：精神分裂症。抑郁状态（仅限现有治疗充分无效的情况）。阿尔茨海默型痴呆伴发的焦躁感、易激惹、兴奋引发的过度活动或攻击性言行。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264699",
+      "identifiers": {
+        "nmpa": "CTR20264699"
+      },
+      "briefTitle": "CGT-8306片人体生物等效性研究",
+      "officialTitle": "CGT-8306片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "2型糖尿病"
+      ],
+      "keywords": [
+        "CGT-8306片"
+      ],
+      "interventions": [
+        {
+          "name": "CGT-8306片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "CGT-8306片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264699",
+      "plainSummary": "NMPA 公开登记：CGT-8306片；适应症：2型糖尿病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264695",
+      "identifiers": {
+        "nmpa": "CTR20264695"
+      },
+      "briefTitle": "利格列汀二甲双胍片（Ⅱ）生物等效性研究",
+      "officialTitle": "利格列汀二甲双胍片（Ⅱ）生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品配合饮食控制和运动，适用于适合接受利格列汀和二甲双胍治疗的2型糖尿病成年患者，用以改善这些患者的血糖控制水平。"
+      ],
+      "keywords": [
+        "利格列汀二甲双胍片（Ⅱ）"
+      ],
+      "interventions": [
+        {
+          "name": "利格列汀二甲双胍片（Ⅱ）",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "利格列汀二甲双胍片（Ⅱ）生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264695",
+      "plainSummary": "NMPA 公开登记：利格列汀二甲双胍片（Ⅱ）；适应症：本品配合饮食控制和运动，适用于适合接受利格列汀和二甲双胍治疗的2型糖尿病成年患者，用以改善这些患者的血糖控制水平。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264690",
+      "identifiers": {
+        "nmpa": "CTR20264690"
+      },
+      "briefTitle": "多替诺雷片生物等效性试验",
+      "officialTitle": "多替诺雷片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于痛风伴高尿酸血症患者。"
+      ],
+      "keywords": [
+        "多替诺雷片"
+      ],
+      "interventions": [
+        {
+          "name": "多替诺雷片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "多替诺雷片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264690",
+      "plainSummary": "NMPA 公开登记：多替诺雷片；适应症：适用于痛风伴高尿酸血症患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264689",
+      "identifiers": {
+        "nmpa": "CTR20264689"
+      },
+      "briefTitle": "厄贝沙坦氢氯噻嗪片生物等效性试验",
+      "officialTitle": "厄贝沙坦氢氯噻嗪片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于治疗原发性高血压。 该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。"
+      ],
+      "keywords": [
+        "厄贝沙坦氢氯噻嗪片"
+      ],
+      "interventions": [
+        {
+          "name": "厄贝沙坦氢氯噻嗪片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "厄贝沙坦氢氯噻嗪片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264689",
+      "plainSummary": "NMPA 公开登记：厄贝沙坦氢氯噻嗪片；适应症：用于治疗原发性高血压。 该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264676",
+      "identifiers": {
+        "nmpa": "CTR20264676"
+      },
+      "briefTitle": "富马酸比索洛尔片生物等效性试验",
+      "officialTitle": "富马酸比索洛尔片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品适用于在以下情况下治疗：1）高血压、2）冠心病（心绞痛）、3）伴有左心室收缩功能减退（射血分数≤35%）的慢性稳定性心力衰竭。"
+      ],
+      "keywords": [
+        "富马酸比索洛尔片"
+      ],
+      "interventions": [
+        {
+          "name": "富马酸比索洛尔片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "富马酸比索洛尔片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264676",
+      "plainSummary": "NMPA 公开登记：富马酸比索洛尔片；适应症：本品适用于在以下情况下治疗：1）高血压、2）冠心病（心绞痛）、3）伴有左心室收缩功能减退（射血分数≤35%）的慢性稳定性心力衰竭。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264665",
+      "identifiers": {
+        "nmpa": "CTR20264665"
+      },
+      "briefTitle": "克感利咽口服液治疗小儿急性上呼吸道感染（风热感冒证）Ⅱ期临床研究",
+      "officialTitle": "克感利咽口服液治疗小儿急性上呼吸道感染（风热感冒证）Ⅱ期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "急性上呼吸道感染（风热感冒证）"
+      ],
+      "keywords": [
+        "克感利咽口服液"
+      ],
+      "interventions": [
+        {
+          "name": "克感利咽口服液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "克感利咽口服液治疗小儿急性上呼吸道感染（风热感冒证）Ⅱ期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264665",
+      "plainSummary": "NMPA 公开登记：克感利咽口服液；适应症：急性上呼吸道感染（风热感冒证）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264658",
+      "identifiers": {
+        "nmpa": "CTR20264658"
+      },
+      "briefTitle": "QLC5508联合治疗在晚期黑色素瘤参与者中的有效性和安全性的II期临床研究",
+      "officialTitle": "QLC5508联合治疗在晚期黑色素瘤参与者中的有效性和安全性的II期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期黑色素瘤"
+      ],
+      "keywords": [
+        "注射用QLC5508"
+      ],
+      "interventions": [
+        {
+          "name": "注射用QLC5508",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "QLC5508联合治疗在晚期黑色素瘤参与者中的有效性和安全性的II期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264658",
+      "plainSummary": "NMPA 公开登记：注射用QLC5508；适应症：晚期黑色素瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264653",
+      "identifiers": {
+        "nmpa": "CTR20264653"
+      },
+      "briefTitle": "BL-B01D1（皮下注射）在局部晚期或转移性消化道肿瘤及其他实体瘤患者中的 I 期临床研究",
+      "officialTitle": "BL-B01D1（皮下注射）在局部晚期或转移性消化道肿瘤及其他实体瘤患者中的 I 期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "单药用于晚期实体瘤"
+      ],
+      "keywords": [
+        "注射用BL-B01D1（皮下注射）"
+      ],
+      "interventions": [
+        {
+          "name": "注射用BL-B01D1（皮下注射）",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "BL-B01D1（皮下注射）在局部晚期或转移性消化道肿瘤及其他实体瘤患者中的 I 期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264653",
+      "plainSummary": "NMPA 公开登记：注射用BL-B01D1（皮下注射）；适应症：单药用于晚期实体瘤。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
