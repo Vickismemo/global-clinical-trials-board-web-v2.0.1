@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T18:40:02Z",
-  "sourceProcessedAt": "2026-12-10T18:40:02Z",
+  "generatedAt": "2026-12-11T19:55:16Z",
+  "sourceProcessedAt": "2026-12-11T19:55:16Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 493,
+  "recordCount": 497,
   "records": [
     {
       "id": "CTR20260083",
@@ -17748,6 +17748,150 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264653",
       "plainSummary": "NMPA 公开登记：注射用BL-B01D1（皮下注射）；适应症：单药用于晚期实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264727",
+      "identifiers": {
+        "nmpa": "CTR20264727"
+      },
+      "briefTitle": "阿仑膦酸钠维D3片人体生物等效性研究",
+      "officialTitle": "阿仑膦酸钠维D3片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "治疗绝经后妇女骨质疏松症以增加骨量，并降低骨折发生率，包括髋部和椎骨骨折（椎体压缩性骨折）；治疗男性骨质疏松症以增加骨量。"
+      ],
+      "keywords": [
+        "阿仑膦酸钠维D3片(Ⅱ)"
+      ],
+      "interventions": [
+        {
+          "name": "阿仑膦酸钠维D3片(Ⅱ)",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "阿仑膦酸钠维D3片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264727",
+      "plainSummary": "NMPA 公开登记：阿仑膦酸钠维D3片(Ⅱ)；适应症：治疗绝经后妇女骨质疏松症以增加骨量，并降低骨折发生率，包括髋部和椎骨骨折（椎体压缩性骨折）；治疗男性骨质疏松症以增加骨量。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264721",
+      "identifiers": {
+        "nmpa": "CTR20264721"
+      },
+      "briefTitle": "评价氟轻松氢醌维A酸乳膏用于治疗中、重度黄褐斑有效性和安全性的临床试验",
+      "officialTitle": "评价氟轻松氢醌维A酸乳膏用于治疗中、重度黄褐斑有效性和安全性的临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于在使用防晒剂等避光措施下，对面部中、重度黄褐斑的短期治疗"
+      ],
+      "keywords": [
+        "氟轻松氢醌维A酸乳膏"
+      ],
+      "interventions": [
+        {
+          "name": "氟轻松氢醌维A酸乳膏",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价氟轻松氢醌维A酸乳膏用于治疗中、重度黄褐斑有效性和安全性的临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264721",
+      "plainSummary": "NMPA 公开登记：氟轻松氢醌维A酸乳膏；适应症：适用于在使用防晒剂等避光措施下，对面部中、重度黄褐斑的短期治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264712",
+      "identifiers": {
+        "nmpa": "CTR20264712"
+      },
+      "briefTitle": "注射用聚乙二醇化促血小板生成肽II期-ITP临床试验",
+      "officialTitle": "注射用聚乙二醇化促血小板生成肽II期-ITP临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "原发免疫性血小板减少症"
+      ],
+      "keywords": [
+        "注射用聚乙二醇化促血小板生成肽"
+      ],
+      "interventions": [
+        {
+          "name": "注射用聚乙二醇化促血小板生成肽",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "注射用聚乙二醇化促血小板生成肽II期-ITP临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264712",
+      "plainSummary": "NMPA 公开登记：注射用聚乙二醇化促血小板生成肽；适应症：原发免疫性血小板减少症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264663",
+      "identifiers": {
+        "nmpa": "CTR20264663"
+      },
+      "briefTitle": "缬沙坦氨氯地平片（Ⅰ）人体生物等效性试验",
+      "officialTitle": "缬沙坦氨氯地平片（Ⅰ）人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "治疗原发性高血压。 本品用于单药治疗不能充分控制血压的患者。"
+      ],
+      "keywords": [
+        "缬沙坦氨氯地平片（Ⅰ）"
+      ],
+      "interventions": [
+        {
+          "name": "缬沙坦氨氯地平片（Ⅰ）",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "缬沙坦氨氯地平片（Ⅰ）人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264663",
+      "plainSummary": "NMPA 公开登记：缬沙坦氨氯地平片（Ⅰ）；适应症：治疗原发性高血压。 本品用于单药治疗不能充分控制血压的患者。。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
