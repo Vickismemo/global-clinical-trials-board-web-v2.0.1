@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T18:08:44Z",
-  "sourceProcessedAt": "2026-12-13T18:08:44Z",
+  "generatedAt": "2026-12-14T19:47:45Z",
+  "sourceProcessedAt": "2026-12-14T19:47:45Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 497,
+  "recordCount": 504,
   "records": [
     {
       "id": "CTR20260083",
@@ -17892,6 +17892,258 @@
       "developmentStageLabel": "BE 生物等效性试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264663",
       "plainSummary": "NMPA 公开登记：缬沙坦氨氯地平片（Ⅰ）；适应症：治疗原发性高血压。 本品用于单药治疗不能充分控制血压的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264738",
+      "identifiers": {
+        "nmpa": "CTR20264738"
+      },
+      "briefTitle": "评估KVC-191 喷雾剂在健康成人参与者中的安全性、耐受性和药代动力学特征的的Ⅰ期临床试验",
+      "officialTitle": "评估KVC-191 喷雾剂在健康成人参与者中的安全性、耐受性和药代动力学特征的的Ⅰ期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "带状疱疹后神经痛（PHN）"
+      ],
+      "keywords": [
+        "KVC-191 喷雾剂"
+      ],
+      "interventions": [
+        {
+          "name": "KVC-191 喷雾剂",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估KVC-191 喷雾剂在健康成人参与者中的安全性、耐受性和药代动力学特征的的Ⅰ期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264738",
+      "plainSummary": "NMPA 公开登记：KVC-191 喷雾剂；适应症：带状疱疹后神经痛（PHN）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264730",
+      "identifiers": {
+        "nmpa": "CTR20264730"
+      },
+      "briefTitle": "一项评估局部用盐酸氨酮戊酸散光动力学治疗（ALA-PDT）在宫颈高级别鳞状上皮内病变（HSIL）患者中的有效性和安全性的多中心II期临床研究",
+      "officialTitle": "一项评估局部用盐酸氨酮戊酸散光动力学治疗（ALA-PDT）在宫颈高级别鳞状上皮内病变（HSIL）患者中的有效性和安全性的多中心II期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "宫颈上皮内瘤变（CIN）"
+      ],
+      "keywords": [
+        "局部用盐酸氨酮戊酸散"
+      ],
+      "interventions": [
+        {
+          "name": "局部用盐酸氨酮戊酸散",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评估局部用盐酸氨酮戊酸散光动力学治疗（ALA-PDT）在宫颈高级别鳞状上皮内病变（HSIL）患者中的有效性和安全性的多中心II期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264730",
+      "plainSummary": "NMPA 公开登记：局部用盐酸氨酮戊酸散；适应症：宫颈上皮内瘤变（CIN）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264715",
+      "identifiers": {
+        "nmpa": "CTR20264715"
+      },
+      "briefTitle": "索特西普治疗CpcPH-HFpEF的III期研究",
+      "officialTitle": "索特西普治疗CpcPH-HFpEF的III期研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "CpcPH-HFpEF"
+      ],
+      "keywords": [
+        "索特西普注射液"
+      ],
+      "interventions": [
+        {
+          "name": "索特西普注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "索特西普治疗CpcPH-HFpEF的III期研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE3",
+      "developmentStageLabel": "Ⅲ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264715",
+      "plainSummary": "NMPA 公开登记：索特西普注射液；适应症：CpcPH-HFpEF。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264710",
+      "identifiers": {
+        "nmpa": "CTR20264710"
+      },
+      "briefTitle": "一项检测BI 3034701是否有助于控制2型糖尿病成人患者血糖的研究",
+      "officialTitle": "一项检测BI 3034701是否有助于控制2型糖尿病成人患者血糖的研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "在饮食、运动以及二甲双胍和/或SGLT-2抑制剂治疗后血糖仍控制不佳的2型糖尿病。（二型糖尿病）"
+      ],
+      "keywords": [
+        "BI 3034701"
+      ],
+      "interventions": [
+        {
+          "name": "BI 3034701",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项检测BI 3034701是否有助于控制2型糖尿病成人患者血糖的研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264710",
+      "plainSummary": "NMPA 公开登记：BI 3034701；适应症：在饮食、运动以及二甲双胍和/或SGLT-2抑制剂治疗后血糖仍控制不佳的2型糖尿病。（二型糖尿病）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264694",
+      "identifiers": {
+        "nmpa": "CTR20264694"
+      },
+      "briefTitle": "苯溴马隆片人体生物等效性试验",
+      "officialTitle": "苯溴马隆片人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "改善高尿酸血症痛风、高血压伴高尿酸血症"
+      ],
+      "keywords": [
+        "苯溴马隆片"
+      ],
+      "interventions": [
+        {
+          "name": "苯溴马隆片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "苯溴马隆片人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264694",
+      "plainSummary": "NMPA 公开登记：苯溴马隆片；适应症：改善高尿酸血症痛风、高血压伴高尿酸血症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264685",
+      "identifiers": {
+        "nmpa": "CTR20264685"
+      },
+      "briefTitle": "评价QLS1410片在慢性肾脏病患者中多中心的Ⅱ期临床研究",
+      "officialTitle": "评价QLS1410片在慢性肾脏病患者中多中心的Ⅱ期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "慢性肾脏病"
+      ],
+      "keywords": [
+        "QLS1410片"
+      ],
+      "interventions": [
+        {
+          "name": "QLS1410片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价QLS1410片在慢性肾脏病患者中多中心的Ⅱ期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264685",
+      "plainSummary": "NMPA 公开登记：QLS1410片；适应症：慢性肾脏病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264679",
+      "identifiers": {
+        "nmpa": "CTR20264679"
+      },
+      "briefTitle": "玛巴洛沙韦干混悬生物等效性试验",
+      "officialTitle": "玛巴洛沙韦干混悬生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品适用于5至12岁以下单纯性甲型和乙型流感儿童患者，包括既往健康的患者以及存在流感并发症高风险的患者。"
+      ],
+      "keywords": [
+        "玛巴洛沙韦干混悬剂"
+      ],
+      "interventions": [
+        {
+          "name": "玛巴洛沙韦干混悬剂",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "玛巴洛沙韦干混悬生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264679",
+      "plainSummary": "NMPA 公开登记：玛巴洛沙韦干混悬剂；适应症：本品适用于5至12岁以下单纯性甲型和乙型流感儿童患者，包括既往健康的患者以及存在流感并发症高风险的患者。。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
