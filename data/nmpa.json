@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T19:47:45Z",
-  "sourceProcessedAt": "2026-12-14T19:47:45Z",
+  "generatedAt": "2026-12-15T23:32:54Z",
+  "sourceProcessedAt": "2026-12-15T23:32:54Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 504,
+  "recordCount": 510,
   "records": [
     {
       "id": "CTR20260083",
@@ -18144,6 +18144,222 @@
       "developmentStageLabel": "BE 生物等效性试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264679",
       "plainSummary": "NMPA 公开登记：玛巴洛沙韦干混悬剂；适应症：本品适用于5至12岁以下单纯性甲型和乙型流感儿童患者，包括既往健康的患者以及存在流感并发症高风险的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264758",
+      "identifiers": {
+        "nmpa": "CTR20264758"
+      },
+      "briefTitle": "Rusfertide治疗中国真性红细胞增多症患者的II期试验",
+      "officialTitle": "Rusfertide治疗中国真性红细胞增多症患者的II期试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "真性红细胞增多症（Polycythemia vera, PV）"
+      ],
+      "keywords": [
+        "注射用TAK-121"
+      ],
+      "interventions": [
+        {
+          "name": "注射用TAK-121",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "Rusfertide治疗中国真性红细胞增多症患者的II期试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264758",
+      "plainSummary": "NMPA 公开登记：注射用TAK-121；适应症：真性红细胞增多症（Polycythemia vera, PV）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264751",
+      "identifiers": {
+        "nmpa": "CTR20264751"
+      },
+      "briefTitle": "甲巯咪唑片在中国健康试验参与者中空腹和餐后给药条件下随机、开放、单剂量、两序列、两周期、双交叉生物等效性试验",
+      "officialTitle": "甲巯咪唑片在中国健康试验参与者中空腹和餐后给药条件下随机、开放、单剂量、两序列、两周期、双交叉生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "甲状腺功能亢进"
+      ],
+      "keywords": [
+        "甲巯咪唑片"
+      ],
+      "interventions": [
+        {
+          "name": "甲巯咪唑片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "甲巯咪唑片在中国健康试验参与者中空腹和餐后给药条件下随机、开放、单剂量、两序列、两周期、双交叉生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264751",
+      "plainSummary": "NMPA 公开登记：甲巯咪唑片；适应症：甲状腺功能亢进。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264749",
+      "identifiers": {
+        "nmpa": "CTR20264749"
+      },
+      "briefTitle": "YFZ-2PD治疗小儿急性咽炎（肺胃热盛证）有效性和安全性的随机、双盲、极低剂量模拟剂对照、多中心Ⅱ期临床试验",
+      "officialTitle": "YFZ-2PD治疗小儿急性咽炎（肺胃热盛证）有效性和安全性的随机、双盲、极低剂量模拟剂对照、多中心Ⅱ期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "小儿急性咽炎"
+      ],
+      "keywords": [
+        "YFZ-002"
+      ],
+      "interventions": [
+        {
+          "name": "YFZ-002",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "YFZ-2PD治疗小儿急性咽炎（肺胃热盛证）有效性和安全性的随机、双盲、极低剂量模拟剂对照、多中心Ⅱ期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264749",
+      "plainSummary": "NMPA 公开登记：YFZ-002；适应症：小儿急性咽炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264742",
+      "identifiers": {
+        "nmpa": "CTR20264742"
+      },
+      "briefTitle": "一项评估三特异性T 细胞衔接抗体BG-T0920 在DLBCL 及其他侵袭性B细胞恶性肿瘤患者中的安全性和作用机制的研究",
+      "officialTitle": "一项评估三特异性T 细胞衔接抗体BG-T0920 在DLBCL 及其他侵袭性B细胞恶性肿瘤患者中的安全性和作用机制的研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "弥漫性大 B 细胞淋巴瘤和其他侵袭性B 细胞恶性肿瘤"
+      ],
+      "keywords": [
+        "NA"
+      ],
+      "interventions": [
+        {
+          "name": "NA",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评估三特异性T 细胞衔接抗体BG-T0920 在DLBCL 及其他侵袭性B细胞恶性肿瘤患者中的安全性和作用机制的研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264742",
+      "plainSummary": "NMPA 公开登记：NA；适应症：弥漫性大 B 细胞淋巴瘤和其他侵袭性B 细胞恶性肿瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264734",
+      "identifiers": {
+        "nmpa": "CTR20264734"
+      },
+      "briefTitle": "氟哌噻吨美利曲辛片在健康试验参与者中的生物等效性试验",
+      "officialTitle": "氟哌噻吨美利曲辛片在健康试验参与者中的生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "轻、中度抑郁和焦虑。 神经衰弱、心因性抑郁，抑郁性神经官能症，隐匿性抑郁，心身疾病伴焦虑和情感淡漠，更年期抑郁，嗜酒及药瘾者的焦躁不安及抑郁。"
+      ],
+      "keywords": [
+        "氟哌噻吨美利曲辛片"
+      ],
+      "interventions": [
+        {
+          "name": "氟哌噻吨美利曲辛片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "氟哌噻吨美利曲辛片在健康试验参与者中的生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264734",
+      "plainSummary": "NMPA 公开登记：氟哌噻吨美利曲辛片；适应症：轻、中度抑郁和焦虑。 神经衰弱、心因性抑郁，抑郁性神经官能症，隐匿性抑郁，心身疾病伴焦虑和情感淡漠，更年期抑郁，嗜酒及药瘾者的焦躁不安及抑郁。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20255251",
+      "identifiers": {
+        "nmpa": "CTR20255251"
+      },
+      "briefTitle": "评价口服炔丙基半胱氨酸胶囊在中国健康受试者中单次给药的I期临床研究",
+      "officialTitle": "评价口服炔丙基半胱氨酸胶囊在中国健康受试者中单次给药的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "类风湿性关节炎"
+      ],
+      "keywords": [
+        "炔丙基半胱氨酸胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "炔丙基半胱氨酸胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价口服炔丙基半胱氨酸胶囊在中国健康受试者中单次给药的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20255251",
+      "plainSummary": "NMPA 公开登记：炔丙基半胱氨酸胶囊；适应症：类风湿性关节炎。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
