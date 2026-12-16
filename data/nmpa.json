@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T23:32:54Z",
-  "sourceProcessedAt": "2026-12-15T23:32:54Z",
+  "generatedAt": "2026-12-16T14:41:00Z",
+  "sourceProcessedAt": "2026-12-16T14:41:00Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 510,
+  "recordCount": 519,
   "records": [
     {
       "id": "CTR20260083",
@@ -18360,6 +18360,330 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20255251",
       "plainSummary": "NMPA 公开登记：炔丙基半胱氨酸胶囊；适应症：类风湿性关节炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264772",
+      "identifiers": {
+        "nmpa": "CTR20264772"
+      },
+      "briefTitle": "艾瑞昔布片健康人体生物等效性试验",
+      "officialTitle": "艾瑞昔布片健康人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于缓解骨关节炎的疼痛症状"
+      ],
+      "keywords": [
+        "艾瑞昔布片"
+      ],
+      "interventions": [
+        {
+          "name": "艾瑞昔布片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "艾瑞昔布片健康人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264772",
+      "plainSummary": "NMPA 公开登记：艾瑞昔布片；适应症：用于缓解骨关节炎的疼痛症状。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264769",
+      "identifiers": {
+        "nmpa": "CTR20264769"
+      },
+      "briefTitle": "阿莫西林胶囊生物等效性试验",
+      "officialTitle": "阿莫西林胶囊生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于治疗人体多部位细菌引发的感染；也可与其他药物联用，用于胃溃疡的治疗。"
+      ],
+      "keywords": [
+        "阿莫西林胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "阿莫西林胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "阿莫西林胶囊生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264769",
+      "plainSummary": "NMPA 公开登记：阿莫西林胶囊；适应症：用于治疗人体多部位细菌引发的感染；也可与其他药物联用，用于胃溃疡的治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264767",
+      "identifiers": {
+        "nmpa": "CTR20264767"
+      },
+      "briefTitle": "甲磺酸倍他司汀片生物等效性试验",
+      "officialTitle": "甲磺酸倍他司汀片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "下列疾病伴发的眩晕、头晕感。梅尼埃病、梅尼埃综合征、眩晕症。"
+      ],
+      "keywords": [
+        "甲磺酸倍他司汀片"
+      ],
+      "interventions": [
+        {
+          "name": "甲磺酸倍他司汀片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "甲磺酸倍他司汀片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264767",
+      "plainSummary": "NMPA 公开登记：甲磺酸倍他司汀片；适应症：下列疾病伴发的眩晕、头晕感。梅尼埃病、梅尼埃综合征、眩晕症。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264762",
+      "identifiers": {
+        "nmpa": "CTR20264762"
+      },
+      "briefTitle": "苯磺酸美洛加巴林片人体生物等效性研究",
+      "officialTitle": "苯磺酸美洛加巴林片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品用于治疗成人糖尿病性周围神经病理性疼痛。"
+      ],
+      "keywords": [
+        "苯磺酸美洛加巴林片"
+      ],
+      "interventions": [
+        {
+          "name": "苯磺酸美洛加巴林片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "苯磺酸美洛加巴林片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264762",
+      "plainSummary": "NMPA 公开登记：苯磺酸美洛加巴林片；适应症：本品用于治疗成人糖尿病性周围神经病理性疼痛。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264752",
+      "identifiers": {
+        "nmpa": "CTR20264752"
+      },
+      "briefTitle": "多聚糖超顺磁氧化铁用于慢性肾脏病患者冠状动脉磁共振成像",
+      "officialTitle": "多聚糖超顺磁氧化铁用于慢性肾脏病患者冠状动脉磁共振成像",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "慢性肾脏病患者冠状动脉磁共振增强成像"
+      ],
+      "keywords": [
+        "多聚糖超顺磁氧化铁注射液"
+      ],
+      "interventions": [
+        {
+          "name": "多聚糖超顺磁氧化铁注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "多聚糖超顺磁氧化铁用于慢性肾脏病患者冠状动脉磁共振成像"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264752",
+      "plainSummary": "NMPA 公开登记：多聚糖超顺磁氧化铁注射液；适应症：慢性肾脏病患者冠状动脉磁共振增强成像。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264739",
+      "identifiers": {
+        "nmpa": "CTR20264739"
+      },
+      "briefTitle": "恒格列净在肾功能不全参与者中的平行，开放的药代动力学和安全性研究",
+      "officialTitle": "恒格列净在肾功能不全参与者中的平行，开放的药代动力学和安全性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "糖尿病、慢性肾脏病"
+      ],
+      "keywords": [
+        "脯氨酸恒格列净片"
+      ],
+      "interventions": [
+        {
+          "name": "脯氨酸恒格列净片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "恒格列净在肾功能不全参与者中的平行，开放的药代动力学和安全性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264739",
+      "plainSummary": "NMPA 公开登记：脯氨酸恒格列净片；适应症：糖尿病、慢性肾脏病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264737",
+      "identifiers": {
+        "nmpa": "CTR20264737"
+      },
+      "briefTitle": "盐酸二甲双胍缓释片人体生物等效性研究",
+      "officialTitle": "盐酸二甲双胍缓释片人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "1. 本品作为单独治疗，建议联合饮食和运动疗法，达到控制2型糖尿病血糖作用。 2. 本品可以与磺脲类药物或胰岛素联合使用，以控制成人血糖。"
+      ],
+      "keywords": [
+        "盐酸二甲双胍缓释片"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸二甲双胍缓释片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸二甲双胍缓释片人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264737",
+      "plainSummary": "NMPA 公开登记：盐酸二甲双胍缓释片；适应症：1. 本品作为单独治疗，建议联合饮食和运动疗法，达到控制2型糖尿病血糖作用。 2. 本品可以与磺脲类药物或胰岛素联合使用，以控制成人血糖。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264736",
+      "identifiers": {
+        "nmpa": "CTR20264736"
+      },
+      "briefTitle": "马来酸氟诺替尼片在肝功能不全和肝功能正常试验参与者中的药代动力学和安全性的I期临床研究",
+      "officialTitle": "马来酸氟诺替尼片在肝功能不全和肝功能正常试验参与者中的药代动力学和安全性的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "骨髓增殖性肿瘤"
+      ],
+      "keywords": [
+        "马来酸氟诺替尼片"
+      ],
+      "interventions": [
+        {
+          "name": "马来酸氟诺替尼片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "马来酸氟诺替尼片在肝功能不全和肝功能正常试验参与者中的药代动力学和安全性的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264736",
+      "plainSummary": "NMPA 公开登记：马来酸氟诺替尼片；适应症：骨髓增殖性肿瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264719",
+      "identifiers": {
+        "nmpa": "CTR20264719"
+      },
+      "briefTitle": "评估成人超重或肥胖试验参与者由替尔泊肽转换成佐维格鲁肽治疗的疗效和安全性研究。",
+      "officialTitle": "评估成人超重或肥胖试验参与者由替尔泊肽转换成佐维格鲁肽治疗的疗效和安全性研究。",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "肥胖或超重"
+      ],
+      "keywords": [
+        "佐维格鲁肽注射液"
+      ],
+      "interventions": [
+        {
+          "name": "佐维格鲁肽注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估成人超重或肥胖试验参与者由替尔泊肽转换成佐维格鲁肽治疗的疗效和安全性研究。"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264719",
+      "plainSummary": "NMPA 公开登记：佐维格鲁肽注射液；适应症：肥胖或超重。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
