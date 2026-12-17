@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T14:41:00Z",
-  "sourceProcessedAt": "2026-12-16T14:41:00Z",
+  "generatedAt": "2026-12-17T10:14:14Z",
+  "sourceProcessedAt": "2026-12-17T10:14:14Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 519,
+  "recordCount": 532,
   "records": [
     {
       "id": "CTR20260083",
@@ -18684,6 +18684,474 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264719",
       "plainSummary": "NMPA 公开登记：佐维格鲁肽注射液；适应症：肥胖或超重。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264810",
+      "identifiers": {
+        "nmpa": "CTR20264810"
+      },
+      "briefTitle": "普拉睾酮阴道栓在健康绝经后女性试验参与者中单中心、随机、开放、单次给药、四周期、完全重复交叉的空腹状态下生物等效性试验",
+      "officialTitle": "普拉睾酮阴道栓在健康绝经后女性试验参与者中单中心、随机、开放、单次给药、四周期、完全重复交叉的空腹状态下生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于治疗绝经后妇女中度至重度的外阴和阴道萎缩"
+      ],
+      "keywords": [
+        "普拉睾酮阴道栓"
+      ],
+      "interventions": [
+        {
+          "name": "普拉睾酮阴道栓",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "普拉睾酮阴道栓在健康绝经后女性试验参与者中单中心、随机、开放、单次给药、四周期、完全重复交叉的空腹状态下生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264810",
+      "plainSummary": "NMPA 公开登记：普拉睾酮阴道栓；适应症：适用于治疗绝经后妇女中度至重度的外阴和阴道萎缩。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264798",
+      "identifiers": {
+        "nmpa": "CTR20264798"
+      },
+      "briefTitle": "XLS-103注射液治疗基因型为HLA-A*11:01，肿瘤新生抗原KRAS G12V突变阳性的晚期实体瘤的临床试验",
+      "officialTitle": "XLS-103注射液治疗基因型为HLA-A*11:01，肿瘤新生抗原KRAS G12V突变阳性的晚期实体瘤的临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期非小细胞肺癌； 晚期胰腺癌"
+      ],
+      "keywords": [
+        "XLS-103注射液"
+      ],
+      "interventions": [
+        {
+          "name": "XLS-103注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "XLS-103注射液治疗基因型为HLA-A*11:01，肿瘤新生抗原KRAS G12V突变阳性的晚期实体瘤的临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264798",
+      "plainSummary": "NMPA 公开登记：XLS-103注射液；适应症：晚期非小细胞肺癌； 晚期胰腺癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264797",
+      "identifiers": {
+        "nmpa": "CTR20264797"
+      },
+      "briefTitle": "非洛地平片在空腹及餐后条件下的人体生物等效性试验",
+      "officialTitle": "非洛地平片在空腹及餐后条件下的人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于轻、中度原发性高血压的治疗"
+      ],
+      "keywords": [
+        "非洛地平片"
+      ],
+      "interventions": [
+        {
+          "name": "非洛地平片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "非洛地平片在空腹及餐后条件下的人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264797",
+      "plainSummary": "NMPA 公开登记：非洛地平片；适应症：用于轻、中度原发性高血压的治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264793",
+      "identifiers": {
+        "nmpa": "CTR20264793"
+      },
+      "briefTitle": "艾托格列净片生物等效性试验",
+      "officialTitle": "艾托格列净片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "在单独使用盐酸二甲双胍血糖控制不佳时，本品可与盐酸二甲双胍联合使用，配合饮食和运动改善成人2型糖尿病患者的血糖控制。"
+      ],
+      "keywords": [
+        "艾托格列净片"
+      ],
+      "interventions": [
+        {
+          "name": "艾托格列净片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "艾托格列净片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264793",
+      "plainSummary": "NMPA 公开登记：艾托格列净片；适应症：在单独使用盐酸二甲双胍血糖控制不佳时，本品可与盐酸二甲双胍联合使用，配合饮食和运动改善成人2型糖尿病患者的血糖控制。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264785",
+      "identifiers": {
+        "nmpa": "CTR20264785"
+      },
+      "briefTitle": "磷酸奥司他韦颗粒在中国健康试验参与者中单中心、随机、开放、单剂量、两制剂、两周期、两序列、双交叉、空腹和餐后条件下生物等效性试验",
+      "officialTitle": "磷酸奥司他韦颗粒在中国健康试验参与者中单中心、随机、开放、单剂量、两制剂、两周期、两序列、双交叉、空腹和餐后条件下生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "甲型或乙型流感病毒感染及其预防。"
+      ],
+      "keywords": [
+        "磷酸奥司他韦颗粒"
+      ],
+      "interventions": [
+        {
+          "name": "磷酸奥司他韦颗粒",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "磷酸奥司他韦颗粒在中国健康试验参与者中单中心、随机、开放、单剂量、两制剂、两周期、两序列、双交叉、空腹和餐后条件下生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264785",
+      "plainSummary": "NMPA 公开登记：磷酸奥司他韦颗粒；适应症：甲型或乙型流感病毒感染及其预防。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264782",
+      "identifiers": {
+        "nmpa": "CTR20264782"
+      },
+      "briefTitle": "评价POVETACICEPT治疗免疫球蛋白 A 肾病的有效性",
+      "officialTitle": "评价POVETACICEPT治疗免疫球蛋白 A 肾病的有效性",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "成人免疫球蛋白A（IgA）肾病"
+      ],
+      "keywords": [
+        "暂无"
+      ],
+      "interventions": [
+        {
+          "name": "暂无",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价POVETACICEPT治疗免疫球蛋白 A 肾病的有效性"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264782",
+      "plainSummary": "NMPA 公开登记：暂无；适应症：成人免疫球蛋白A（IgA）肾病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264780",
+      "identifiers": {
+        "nmpa": "CTR20264780"
+      },
+      "briefTitle": "HRS-2189联合氟维司群治疗晚期乳腺癌",
+      "officialTitle": "HRS-2189联合氟维司群治疗晚期乳腺癌",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "无法根治性治疗的局部晚期或转移性乳腺癌"
+      ],
+      "keywords": [
+        "HRS-2189片"
+      ],
+      "interventions": [
+        {
+          "name": "HRS-2189片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HRS-2189联合氟维司群治疗晚期乳腺癌"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264780",
+      "plainSummary": "NMPA 公开登记：HRS-2189片；适应症：无法根治性治疗的局部晚期或转移性乳腺癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264770",
+      "identifiers": {
+        "nmpa": "CTR20264770"
+      },
+      "briefTitle": "一项在心肌梗死后患者中评估pacibekitug对主要心血管事件影响的研究",
+      "officialTitle": "一项在心肌梗死后患者中评估pacibekitug对主要心血管事件影响的研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于既往或近期发生心肌梗死的成人患者，降低非致死性心肌梗死、冠心病死亡和紧急冠状动脉血运重建的风险。"
+      ],
+      "keywords": [
+        "PAC001注射液"
+      ],
+      "interventions": [
+        {
+          "name": "PAC001注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在心肌梗死后患者中评估pacibekitug对主要心血管事件影响的研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264770",
+      "plainSummary": "NMPA 公开登记：PAC001注射液；适应症：用于既往或近期发生心肌梗死的成人患者，降低非致死性心肌梗死、冠心病死亡和紧急冠状动脉血运重建的风险。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264768",
+      "identifiers": {
+        "nmpa": "CTR20264768"
+      },
+      "briefTitle": "富马酸酮替芬胶囊在健康人体空腹/餐后状态下的生物等效性试验",
+      "officialTitle": "富马酸酮替芬胶囊在健康人体空腹/餐后状态下的生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "支气管哮喘；过敏性鼻炎；荨麻疹、湿疹、皮炎、皮肤瘙痒症。"
+      ],
+      "keywords": [
+        "富马酸酮替芬胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "富马酸酮替芬胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "富马酸酮替芬胶囊在健康人体空腹/餐后状态下的生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264768",
+      "plainSummary": "NMPA 公开登记：富马酸酮替芬胶囊；适应症：支气管哮喘；过敏性鼻炎；荨麻疹、湿疹、皮炎、皮肤瘙痒症。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264764",
+      "identifiers": {
+        "nmpa": "CTR20264764"
+      },
+      "briefTitle": "HJ891胶囊的药物-药物相互作用研究",
+      "officialTitle": "HJ891胶囊的药物-药物相互作用研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期非小细胞肺癌"
+      ],
+      "keywords": [
+        "HJ891胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "HJ891胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HJ891胶囊的药物-药物相互作用研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264764",
+      "plainSummary": "NMPA 公开登记：HJ891胶囊；适应症：晚期非小细胞肺癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264756",
+      "identifiers": {
+        "nmpa": "CTR20264756"
+      },
+      "briefTitle": "清肠温中片治疗轻、中度溃疡性结肠炎（寒热错杂，湿热瘀阻证）有效性和安全性的随机、双盲双模拟、阳性药平行对照、多中心III期临床试验",
+      "officialTitle": "清肠温中片治疗轻、中度溃疡性结肠炎（寒热错杂，湿热瘀阻证）有效性和安全性的随机、双盲双模拟、阳性药平行对照、多中心III期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "轻、中度溃疡性结肠炎（寒热错杂、湿热瘀阻证）"
+      ],
+      "keywords": [
+        "清肠温中片"
+      ],
+      "interventions": [
+        {
+          "name": "清肠温中片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "清肠温中片治疗轻、中度溃疡性结肠炎（寒热错杂，湿热瘀阻证）有效性和安全性的随机、双盲双模拟、阳性药平行对照、多中心III期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE3",
+      "developmentStageLabel": "Ⅲ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264756",
+      "plainSummary": "NMPA 公开登记：清肠温中片；适应症：轻、中度溃疡性结肠炎（寒热错杂、湿热瘀阻证）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264755",
+      "identifiers": {
+        "nmpa": "CTR20264755"
+      },
+      "briefTitle": "依托咪酯中/长链脂肪乳注射液生物等效性研究",
+      "officialTitle": "依托咪酯中/长链脂肪乳注射液生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "全身麻醉诱导：成人、6个月以上婴幼儿、儿童和青少年。"
+      ],
+      "keywords": [
+        "依托咪酯中/长链脂肪乳注射液"
+      ],
+      "interventions": [
+        {
+          "name": "依托咪酯中/长链脂肪乳注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "依托咪酯中/长链脂肪乳注射液生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264755",
+      "plainSummary": "NMPA 公开登记：依托咪酯中/长链脂肪乳注射液；适应症：全身麻醉诱导：成人、6个月以上婴幼儿、儿童和青少年。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20244968",
+      "identifiers": {
+        "nmpa": "CTR20244968"
+      },
+      "briefTitle": "TY-9591片联合化疗治疗EGFR敏感突变的局部晚期或转移性非小细胞肺癌",
+      "officialTitle": "TY-9591片联合化疗治疗EGFR敏感突变的局部晚期或转移性非小细胞肺癌",
+      "statusCode": "ACTIVE_NOT_RECRUITING",
+      "statusLabel": "进行中，不再招募",
+      "conditions": [
+        "局部晚期或转移性非小细胞肺癌"
+      ],
+      "keywords": [
+        "TY-9591片"
+      ],
+      "interventions": [
+        {
+          "name": "TY-9591片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "TY-9591片联合化疗治疗EGFR敏感突变的局部晚期或转移性非小细胞肺癌"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20244968",
+      "plainSummary": "NMPA 公开登记：TY-9591片；适应症：局部晚期或转移性非小细胞肺癌。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
