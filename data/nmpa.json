@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T10:14:14Z",
-  "sourceProcessedAt": "2026-12-17T10:14:14Z",
+  "generatedAt": "2026-12-18T09:54:31Z",
+  "sourceProcessedAt": "2026-12-18T09:54:31Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 532,
+  "recordCount": 540,
   "records": [
     {
       "id": "CTR20260083",
@@ -19152,6 +19152,294 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20244968",
       "plainSummary": "NMPA 公开登记：TY-9591片；适应症：局部晚期或转移性非小细胞肺癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264823",
+      "identifiers": {
+        "nmpa": "CTR20264823"
+      },
+      "briefTitle": "厄贝沙坦氢氯噻嗪片人体生物等效性试验",
+      "officialTitle": "厄贝沙坦氢氯噻嗪片人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于治疗原发性高血压。该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。"
+      ],
+      "keywords": [
+        "厄贝沙坦氢氯噻嗪片"
+      ],
+      "interventions": [
+        {
+          "name": "厄贝沙坦氢氯噻嗪片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "厄贝沙坦氢氯噻嗪片人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264823",
+      "plainSummary": "NMPA 公开登记：厄贝沙坦氢氯噻嗪片；适应症：用于治疗原发性高血压。该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264815",
+      "identifiers": {
+        "nmpa": "CTR20264815"
+      },
+      "briefTitle": "盐酸头孢卡品酯颗粒人体生物等效性试验",
+      "officialTitle": "盐酸头孢卡品酯颗粒人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品适用于儿童。 本品适用于对头孢卡品敏感的葡萄球菌属、链球菌属、肺炎球菌、卡他莫拉（布兰汉）菌、大肠埃希菌、柠檬酸杆菌属、克雷伯氏菌属、肠杆菌属、沙雷氏菌属、变形杆菌属、摩氏摩根氏菌、普罗维登斯菌属、流感嗜血杆菌、消化链球菌属、拟杆菌属、普雷沃氏菌属（除二路普雷沃尔菌外）、痤疮丙酸杆菌所致的下列感染： 皮肤软组织感染、淋巴管和淋巴结炎、慢性脓皮病； 咽炎、喉炎、扁桃体炎（包括扁桃体周炎，扁桃体周脓肿）、急性支气管炎、肺炎； 膀胱炎、肾盂肾炎； 中耳炎、鼻窦炎； 猩红热。 用于咽炎、喉炎、扁桃体炎（包括扁桃体周围炎，扁桃体周围脓肿）、急性支气管炎、肺炎、鼻窦炎时，临床医师应根据我国抗菌药物使用指南判断抗菌药物使用的必要性，在认为适合使用本品的情况下使用。"
+      ],
+      "keywords": [
+        "盐酸头孢卡品酯颗粒"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸头孢卡品酯颗粒",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸头孢卡品酯颗粒人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264815",
+      "plainSummary": "NMPA 公开登记：盐酸头孢卡品酯颗粒；适应症：本品适用于儿童。 本品适用于对头孢卡品敏感的葡萄球菌属、链球菌属、肺炎球菌、卡他莫拉（布兰汉）菌、大肠埃希菌、柠檬酸杆菌属、克雷伯氏菌属、肠杆菌属、沙雷氏菌属、变形杆菌属、摩氏摩根氏菌、普罗维登斯菌属、流感嗜血杆菌、消化链球菌属、拟杆菌属、普雷沃氏菌属（除二路普雷沃尔菌外）、痤疮丙酸杆菌所致的下列感染： 皮肤软组织感染、淋巴管和淋巴结炎、慢性脓皮病； 咽炎、喉炎、扁桃体炎（包括扁桃体周炎，扁桃体周脓肿）、急性支气管炎、肺炎； 膀胱炎、肾盂肾炎； 中耳炎、鼻窦炎； 猩红热。 用于咽炎、喉炎、扁桃体炎（包括扁桃体周围炎，扁桃体周围脓肿）、急性支气管炎、肺炎、鼻窦炎时，临床医师应根据我国抗菌药物使用指南判断抗菌药物使用的必要性，在认为适合使用本品的情况下使用。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264806",
+      "identifiers": {
+        "nmpa": "CTR20264806"
+      },
+      "briefTitle": "评价SYS6069在恶性实体瘤试验参与者中的安全性、耐受性、药代动力学、免疫原性和有效性的临床研究",
+      "officialTitle": "评价SYS6069在恶性实体瘤试验参与者中的安全性、耐受性、药代动力学、免疫原性和有效性的临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "恶性实体瘤"
+      ],
+      "keywords": [
+        "SYS6069"
+      ],
+      "interventions": [
+        {
+          "name": "SYS6069",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价SYS6069在恶性实体瘤试验参与者中的安全性、耐受性、药代动力学、免疫原性和有效性的临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264806",
+      "plainSummary": "NMPA 公开登记：SYS6069；适应症：恶性实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264805",
+      "identifiers": {
+        "nmpa": "CTR20264805"
+      },
+      "briefTitle": "盐酸替洛利生片儿童及青少年真实世界研究",
+      "officialTitle": "盐酸替洛利生片儿童及青少年真实世界研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "发作性睡病"
+      ],
+      "keywords": [
+        "盐酸替洛利生片"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸替洛利生片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸替洛利生片儿童及青少年真实世界研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264805",
+      "plainSummary": "NMPA 公开登记：盐酸替洛利生片；适应症：发作性睡病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264777",
+      "identifiers": {
+        "nmpa": "CTR20264777"
+      },
+      "briefTitle": "rilzabrutinib 微片制剂在健康成人参与者中的相对生物利用度",
+      "officialTitle": "rilzabrutinib 微片制剂在健康成人参与者中的相对生物利用度",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "免疫性血小板减少症"
+      ],
+      "keywords": [
+        "Rilzabrutinib片"
+      ],
+      "interventions": [
+        {
+          "name": "Rilzabrutinib片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "rilzabrutinib 微片制剂在健康成人参与者中的相对生物利用度"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264777",
+      "plainSummary": "NMPA 公开登记：Rilzabrutinib片；适应症：免疫性血小板减少症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264774",
+      "identifiers": {
+        "nmpa": "CTR20264774"
+      },
+      "briefTitle": "评价 XG005 片用于癌性疼痛治疗的药代动力学、有效性和安全性研究",
+      "officialTitle": "评价 XG005 片用于癌性疼痛治疗的药代动力学、有效性和安全性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "癌性疼痛"
+      ],
+      "keywords": [
+        "XG005片"
+      ],
+      "interventions": [
+        {
+          "name": "XG005片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价 XG005 片用于癌性疼痛治疗的药代动力学、有效性和安全性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264774",
+      "plainSummary": "NMPA 公开登记：XG005片；适应症：癌性疼痛。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264773",
+      "identifiers": {
+        "nmpa": "CTR20264773"
+      },
+      "briefTitle": "评价MK-7240治疗肺结节病的II期研究",
+      "officialTitle": "评价MK-7240治疗肺结节病的II期研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "肺结节病"
+      ],
+      "keywords": [
+        "MK-7240"
+      ],
+      "interventions": [
+        {
+          "name": "MK-7240",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价MK-7240治疗肺结节病的II期研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264773",
+      "plainSummary": "NMPA 公开登记：MK-7240；适应症：肺结节病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264759",
+      "identifiers": {
+        "nmpa": "CTR20264759"
+      },
+      "briefTitle": "[14C]TQB3454的物质平衡研究",
+      "officialTitle": "[14C]TQB3454的物质平衡研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期实体肿瘤"
+      ],
+      "keywords": [
+        "TQB3454片"
+      ],
+      "interventions": [
+        {
+          "name": "TQB3454片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "[14C]TQB3454的物质平衡研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264759",
+      "plainSummary": "NMPA 公开登记：TQB3454片；适应症：晚期实体肿瘤。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
