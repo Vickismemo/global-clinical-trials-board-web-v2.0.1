@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T09:37:12Z",
-  "sourceProcessedAt": "2026-12-20T09:37:12Z",
+  "generatedAt": "2026-12-21T10:58:06Z",
+  "sourceProcessedAt": "2026-12-21T10:58:06Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 540,
+  "recordCount": 553,
   "records": [
     {
       "id": "CTR20260083",
@@ -19440,6 +19440,474 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264759",
       "plainSummary": "NMPA 公开登记：TQB3454片；适应症：晚期实体肿瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264847",
+      "identifiers": {
+        "nmpa": "CTR20264847"
+      },
+      "briefTitle": "中国成年健康试验参与者中单次和连续口服阿利沙坦酯片的药代动力学研究",
+      "officialTitle": "中国成年健康试验参与者中单次和连续口服阿利沙坦酯片的药代动力学研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "高血压"
+      ],
+      "keywords": [
+        "阿利沙坦酯片"
+      ],
+      "interventions": [
+        {
+          "name": "阿利沙坦酯片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "中国成年健康试验参与者中单次和连续口服阿利沙坦酯片的药代动力学研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264847",
+      "plainSummary": "NMPA 公开登记：阿利沙坦酯片；适应症：高血压。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264839",
+      "identifiers": {
+        "nmpa": "CTR20264839"
+      },
+      "briefTitle": "一项在中重度COPD参与者中评价WIN027的II期试验",
+      "officialTitle": "一项在中重度COPD参与者中评价WIN027的II期试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "中重度慢性阻塞性肺疾病"
+      ],
+      "keywords": [
+        "QX027N注射液"
+      ],
+      "interventions": [
+        {
+          "name": "QX027N注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项在中重度COPD参与者中评价WIN027的II期试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264839",
+      "plainSummary": "NMPA 公开登记：QX027N注射液；适应症：中重度慢性阻塞性肺疾病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264838",
+      "identifiers": {
+        "nmpa": "CTR20264838"
+      },
+      "briefTitle": "评价S01D片在健康人中的安全性、耐受性、药代动力学和食物影响的I期临床研究",
+      "officialTitle": "评价S01D片在健康人中的安全性、耐受性、药代动力学和食物影响的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "耐药肺结核成人患者的治疗"
+      ],
+      "keywords": [
+        "S01D片"
+      ],
+      "interventions": [
+        {
+          "name": "S01D片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价S01D片在健康人中的安全性、耐受性、药代动力学和食物影响的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264838",
+      "plainSummary": "NMPA 公开登记：S01D片；适应症：耐药肺结核成人患者的治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264837",
+      "identifiers": {
+        "nmpa": "CTR20264837"
+      },
+      "briefTitle": "一项评估HLX49（抗HER2 双表位双特异性ADC）在晚期/转移性实体瘤试验参与者中的安全性、耐受性及药代动力学特征的I 期临床研究",
+      "officialTitle": "一项评估HLX49（抗HER2 双表位双特异性ADC）在晚期/转移性实体瘤试验参与者中的安全性、耐受性及药代动力学特征的I 期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期/转移性实体瘤"
+      ],
+      "keywords": [
+        "注射用HLX49"
+      ],
+      "interventions": [
+        {
+          "name": "注射用HLX49",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评估HLX49（抗HER2 双表位双特异性ADC）在晚期/转移性实体瘤试验参与者中的安全性、耐受性及药代动力学特征的I 期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264837",
+      "plainSummary": "NMPA 公开登记：注射用HLX49；适应症：晚期/转移性实体瘤。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264831",
+      "identifiers": {
+        "nmpa": "CTR20264831"
+      },
+      "briefTitle": "甲磺酸奥希替尼片空腹生物等效性试验",
+      "officialTitle": "甲磺酸奥希替尼片空腹生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于ⅠB-ⅢA期存在表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的非小细胞肺癌(NSCLC)患者的治疗，患者须既往接受过手术切除治疗，并由医生决定接受或不接受辅助化疗。 用于接受含铂放化疗期间或之后未出现疾病进展，及具有表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的局部晚期、不可切除(Ⅲ期)非小细胞肺癌(NSCLC)成人患者的治疗。 具有表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的局部晚期或转移性非小细胞肺癌(NSCLC)成人患者的一线治疗。 既往经EGFR酪氨酸激酶抑制剂(TKI)治疗时或治疗后出现疾病进展，并且经检测确认存在EGFR T790M突变阳性的局部晚期或转移性NSCLC成人患者的治疗。 本品联合培美曲塞和铂类化疗药物适用于： 具有表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的局部晚期或转移性非小细胞肺癌(NSCLC)成人患者的一线治疗。"
+      ],
+      "keywords": [
+        "甲磺酸奥希替尼片"
+      ],
+      "interventions": [
+        {
+          "name": "甲磺酸奥希替尼片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "甲磺酸奥希替尼片空腹生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264831",
+      "plainSummary": "NMPA 公开登记：甲磺酸奥希替尼片；适应症：用于ⅠB-ⅢA期存在表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的非小细胞肺癌(NSCLC)患者的治疗，患者须既往接受过手术切除治疗，并由医生决定接受或不接受辅助化疗。 用于接受含铂放化疗期间或之后未出现疾病进展，及具有表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的局部晚期、不可切除(Ⅲ期)非小细胞肺癌(NSCLC)成人患者的治疗。 具有表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的局部晚期或转移性非小细胞肺癌(NSCLC)成人患者的一线治疗。 既往经EGFR酪氨酸激酶抑制剂(TKI)治疗时或治疗后出现疾病进展，并且经检测确认存在EGFR T790M突变阳性的局部晚期或转移性NSCLC成人患者的治疗。 本品联合培美曲塞和铂类化疗药物适用于： 具有表皮生长因子受体(EGFR)外显子19缺失或外显子21(L858R)置换突变的局部晚期或转移性非小细胞肺癌(NSCLC)成人患者的一线治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264830",
+      "identifiers": {
+        "nmpa": "CTR20264830"
+      },
+      "briefTitle": "玛巴洛沙韦干混悬剂人体生物等效性研究",
+      "officialTitle": "玛巴洛沙韦干混悬剂人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于1 至12 岁以下单纯性甲型和乙型流感儿童患者，包括既往健康的患者以及存在流感并发症高风险的患者。"
+      ],
+      "keywords": [
+        "玛巴洛沙韦干混悬剂"
+      ],
+      "interventions": [
+        {
+          "name": "玛巴洛沙韦干混悬剂",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "玛巴洛沙韦干混悬剂人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264830",
+      "plainSummary": "NMPA 公开登记：玛巴洛沙韦干混悬剂；适应症：适用于1 至12 岁以下单纯性甲型和乙型流感儿童患者，包括既往健康的患者以及存在流感并发症高风险的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264826",
+      "identifiers": {
+        "nmpa": "CTR20264826"
+      },
+      "briefTitle": "牛磺熊去氧胆酸胶囊人体生物等效性研究",
+      "officialTitle": "牛磺熊去氧胆酸胶囊人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "溶解胆固醇结石 1.在胆囊或胆管存在1个或多个X-射线可穿透(透视不显影)的直径小于2cm的胆固醇结石 2.拒绝手术治疗或不适合手术治疗 3.十二指肠插管胆汁检查证实胆固醇过饱和"
+      ],
+      "keywords": [
+        "牛磺熊去氧胆酸胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "牛磺熊去氧胆酸胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "牛磺熊去氧胆酸胶囊人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264826",
+      "plainSummary": "NMPA 公开登记：牛磺熊去氧胆酸胶囊；适应症：溶解胆固醇结石 1.在胆囊或胆管存在1个或多个X-射线可穿透(透视不显影)的直径小于2cm的胆固醇结石 2.拒绝手术治疗或不适合手术治疗 3.十二指肠插管胆汁检查证实胆固醇过饱和。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264818",
+      "identifiers": {
+        "nmpa": "CTR20264818"
+      },
+      "briefTitle": "评估罗赛促红素α注射液在非透析慢性肾脏病贫血患者中的安全性、有效性以及药代动力学特征的Ⅱ期临床研究",
+      "officialTitle": "评估罗赛促红素α注射液在非透析慢性肾脏病贫血患者中的安全性、有效性以及药代动力学特征的Ⅱ期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "贫血"
+      ],
+      "keywords": [
+        "罗赛促红素α注射液"
+      ],
+      "interventions": [
+        {
+          "name": "罗赛促红素α注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估罗赛促红素α注射液在非透析慢性肾脏病贫血患者中的安全性、有效性以及药代动力学特征的Ⅱ期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264818",
+      "plainSummary": "NMPA 公开登记：罗赛促红素α注射液；适应症：贫血。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264816",
+      "identifiers": {
+        "nmpa": "CTR20264816"
+      },
+      "briefTitle": "JS212（EGFR/HER3 ADC）对比研究者选择化疗二线治疗晚期食管鳞癌的Ⅲ期研究",
+      "officialTitle": "JS212（EGFR/HER3 ADC）对比研究者选择化疗二线治疗晚期食管鳞癌的Ⅲ期研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "局部晚期不可切除、局部复发或伴远处转移食管鳞癌"
+      ],
+      "keywords": [
+        "JS212"
+      ],
+      "interventions": [
+        {
+          "name": "JS212",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "JS212（EGFR/HER3 ADC）对比研究者选择化疗二线治疗晚期食管鳞癌的Ⅲ期研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE3",
+      "developmentStageLabel": "Ⅲ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264816",
+      "plainSummary": "NMPA 公开登记：JS212；适应症：局部晚期不可切除、局部复发或伴远处转移食管鳞癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264813",
+      "identifiers": {
+        "nmpa": "CTR20264813"
+      },
+      "briefTitle": "一项评价MRO-001在肌萎缩侧索硬化（ALS）患者中的安全性、耐受性和药代动力学的Ia期、随机、双盲、安慰剂对照、多中心、单次和多次给药剂量递增研究",
+      "officialTitle": "一项评价MRO-001在肌萎缩侧索硬化（ALS）患者中的安全性、耐受性和药代动力学的Ia期、随机、双盲、安慰剂对照、多中心、单次和多次给药剂量递增研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "肌萎缩侧索硬化（ALS）"
+      ],
+      "keywords": [
+        "MRO-001HS 胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "MRO-001HS 胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评价MRO-001在肌萎缩侧索硬化（ALS）患者中的安全性、耐受性和药代动力学的Ia期、随机、双盲、安慰剂对照、多中心、单次和多次给药剂量递增研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264813",
+      "plainSummary": "NMPA 公开登记：MRO-001HS 胶囊；适应症：肌萎缩侧索硬化（ALS）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264808",
+      "identifiers": {
+        "nmpa": "CTR20264808"
+      },
+      "briefTitle": "洛索洛芬钠片生物等效性试验",
+      "officialTitle": "洛索洛芬钠片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "1、下述疾患及症状的消炎和镇痛 类风湿关节炎、骨性关节炎、腰痛症、肩关节周围炎、颈肩腕综合征、牙痛。 2、手术后，外伤后及拔牙后的镇痛和消炎。 3、下述疾患的解热和镇痛 急性上呼吸道炎（包括伴有急性支气管炎的急性上呼吸道炎）。"
+      ],
+      "keywords": [
+        "洛索洛芬钠片"
+      ],
+      "interventions": [
+        {
+          "name": "洛索洛芬钠片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "洛索洛芬钠片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264808",
+      "plainSummary": "NMPA 公开登记：洛索洛芬钠片；适应症：1、下述疾患及症状的消炎和镇痛 类风湿关节炎、骨性关节炎、腰痛症、肩关节周围炎、颈肩腕综合征、牙痛。 2、手术后，外伤后及拔牙后的镇痛和消炎。 3、下述疾患的解热和镇痛 急性上呼吸道炎（包括伴有急性支气管炎的急性上呼吸道炎）。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264790",
+      "identifiers": {
+        "nmpa": "CTR20264790"
+      },
+      "briefTitle": "评估HW231019片在中国健康试验参与者中单次口服给药的药代动力学及安全性的I期临床试验",
+      "officialTitle": "评估HW231019片在中国健康试验参与者中单次口服给药的药代动力学及安全性的I期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于急性疼痛的治疗"
+      ],
+      "keywords": [
+        "HW231019片"
+      ],
+      "interventions": [
+        {
+          "name": "HW231019片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估HW231019片在中国健康试验参与者中单次口服给药的药代动力学及安全性的I期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264790",
+      "plainSummary": "NMPA 公开登记：HW231019片；适应症：用于急性疼痛的治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20244967",
+      "identifiers": {
+        "nmpa": "CTR20244967"
+      },
+      "briefTitle": "达格列净二甲双胍缓释片（Ⅰ）生物等效性试验",
+      "officialTitle": "达格列净二甲双胍缓释片（Ⅰ）生物等效性试验",
+      "statusCode": "COMPLETED",
+      "statusLabel": "已完成",
+      "conditions": [
+        "本品配合饮食控制和运动，适用于适合接受达格列净和盐酸二甲双胍治疗的2型糖尿病成人患者改善血糖控制。"
+      ],
+      "keywords": [
+        "达格列净二甲双胍缓释片（Ⅰ）"
+      ],
+      "interventions": [
+        {
+          "name": "达格列净二甲双胍缓释片（Ⅰ）",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "达格列净二甲双胍缓释片（Ⅰ）生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20244967",
+      "plainSummary": "NMPA 公开登记：达格列净二甲双胍缓释片（Ⅰ）；适应症：本品配合饮食控制和运动，适用于适合接受达格列净和盐酸二甲双胍治疗的2型糖尿病成人患者改善血糖控制。。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
