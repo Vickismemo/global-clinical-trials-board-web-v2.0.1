@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T10:58:06Z",
-  "sourceProcessedAt": "2026-12-21T10:58:06Z",
+  "generatedAt": "2026-12-22T10:35:05Z",
+  "sourceProcessedAt": "2026-12-22T10:35:05Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 553,
+  "recordCount": 567,
   "records": [
     {
       "id": "CTR20260083",
@@ -2640,8 +2640,8 @@
       },
       "briefTitle": "HD003细胞治疗复发或难治性多发性骨髓瘤患者的I/II期临床试验",
       "officialTitle": "HD003细胞治疗复发或难治性多发性骨髓瘤患者的I/II期临床试验",
-      "statusCode": "NOT_YET_RECRUITING",
-      "statusLabel": "尚未招募",
+      "statusCode": "RECRUITING",
+      "statusLabel": "招募中",
       "conditions": [
         "复发或难治性多发性骨髓瘤"
       ],
@@ -19908,6 +19908,510 @@
       "developmentStageLabel": "BE 生物等效性试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20244967",
       "plainSummary": "NMPA 公开登记：达格列净二甲双胍缓释片（Ⅰ）；适应症：本品配合饮食控制和运动，适用于适合接受达格列净和盐酸二甲双胍治疗的2型糖尿病成人患者改善血糖控制。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264887",
+      "identifiers": {
+        "nmpa": "CTR20264887"
+      },
+      "briefTitle": "BC923注射液I期临床试验",
+      "officialTitle": "BC923注射液I期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "高血压"
+      ],
+      "keywords": [
+        "BC923注射液"
+      ],
+      "interventions": [
+        {
+          "name": "BC923注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "BC923注射液I期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264887",
+      "plainSummary": "NMPA 公开登记：BC923注射液；适应症：高血压。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264884",
+      "identifiers": {
+        "nmpa": "CTR20264884"
+      },
+      "briefTitle": "盐酸克林霉素棕榈酸酯颗粒人体生物等效性研究",
+      "officialTitle": "盐酸克林霉素棕榈酸酯颗粒人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品（盐酸克林霉素棕榈酸酯）适用于由敏感厌氧菌引起的严重感染。 克林霉素也适用于治疗链球菌、肺炎球菌和葡萄球菌等敏感菌株引起的严重感染，但仅适用于对青霉素过敏的患者或经医生判断不宜使用青霉素的患者。由于存在结肠炎风险，医生在选用克林霉素前，应先考虑感染的严重程度以及有无毒性较低的替代药（如红霉素）。 厌氧菌：严重呼吸道感染，如脓胸、厌氧性肺炎和肺脓肿；严重的皮肤和软组织感染；败血症；腹内感染，如腹膜炎和腹内脓肿（一般由滞留于胃肠道中的厌氧菌引起）；女性盆腔和生殖器感染，如子宫内膜炎、非淋菌性输卵管卵巢脓肿、盆腔蜂窝织炎和术后阴道穹隆感染。 链球菌：严重呼吸道感染；严重的皮肤和软组织感染。 葡萄球菌：严重呼吸道感染；严重的皮肤和软组织感染。 肺炎球菌：严重呼吸道感染。应进行细菌学研究以确定致病菌及其对克林霉素的敏感性。 为减少耐药菌的产生，保证克林霉素及其他抗菌药物的有效性，克林霉素应仅用于治疗或预防已证实或高度怀疑由敏感细菌引起的感染。在选择或调整抗菌疗法时应考虑已获得的培养和药敏信息。若无此类资料，则参考当地的流行病学和药敏特征信息并凭经验选择疗法。"
+      ],
+      "keywords": [
+        "盐酸克林霉素棕榈酸酯颗粒"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸克林霉素棕榈酸酯颗粒",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸克林霉素棕榈酸酯颗粒人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264884",
+      "plainSummary": "NMPA 公开登记：盐酸克林霉素棕榈酸酯颗粒；适应症：本品（盐酸克林霉素棕榈酸酯）适用于由敏感厌氧菌引起的严重感染。 克林霉素也适用于治疗链球菌、肺炎球菌和葡萄球菌等敏感菌株引起的严重感染，但仅适用于对青霉素过敏的患者或经医生判断不宜使用青霉素的患者。由于存在结肠炎风险，医生在选用克林霉素前，应先考虑感染的严重程度以及有无毒性较低的替代药（如红霉素）。 厌氧菌：严重呼吸道感染，如脓胸、厌氧性肺炎和肺脓肿；严重的皮肤和软组织感染；败血症；腹内感染，如腹膜炎和腹内脓肿（一般由滞留于胃肠道中的厌氧菌引起）；女性盆腔和生殖器感染，如子宫内膜炎、非淋菌性输卵管卵巢脓肿、盆腔蜂窝织炎和术后阴道穹隆感染。 链球菌：严重呼吸道感染；严重的皮肤和软组织感染。 葡萄球菌：严重呼吸道感染；严重的皮肤和软组织感染。 肺炎球菌：严重呼吸道感染。应进行细菌学研究以确定致病菌及其对克林霉素的敏感性。 为减少耐药菌的产生，保证克林霉素及其他抗菌药物的有效性，克林霉素应仅用于治疗或预防已证实或高度怀疑由敏感细菌引起的感染。在选择或调整抗菌疗法时应考虑已获得的培养和药敏信息。若无此类资料，则参考当地的流行病学和药敏特征信息并凭经验选择疗法。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264879",
+      "identifiers": {
+        "nmpa": "CTR20264879"
+      },
+      "briefTitle": "评价氟轻松氢醌维A酸乳膏的疗效和安全性",
+      "officialTitle": "评价氟轻松氢醌维A酸乳膏的疗效和安全性",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用在有防晒措施（包括使用防晒霜）的情况下，短期治疗中度至重度面部黄褐斑"
+      ],
+      "keywords": [
+        "氟轻松氢醌维A酸乳膏"
+      ],
+      "interventions": [
+        {
+          "name": "氟轻松氢醌维A酸乳膏",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价氟轻松氢醌维A酸乳膏的疗效和安全性"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264879",
+      "plainSummary": "NMPA 公开登记：氟轻松氢醌维A酸乳膏；适应症：适用在有防晒措施（包括使用防晒霜）的情况下，短期治疗中度至重度面部黄褐斑。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264875",
+      "identifiers": {
+        "nmpa": "CTR20264875"
+      },
+      "briefTitle": "小儿佛芍和中颗粒治疗儿童功能性腹痛（气机阻滞证）Ⅲ期临床试验",
+      "officialTitle": "小儿佛芍和中颗粒治疗儿童功能性腹痛（气机阻滞证）Ⅲ期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "儿童功能性腹痛"
+      ],
+      "keywords": [
+        "小儿佛芍和中颗粒"
+      ],
+      "interventions": [
+        {
+          "name": "小儿佛芍和中颗粒",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "小儿佛芍和中颗粒治疗儿童功能性腹痛（气机阻滞证）Ⅲ期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE3",
+      "developmentStageLabel": "Ⅲ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264875",
+      "plainSummary": "NMPA 公开登记：小儿佛芍和中颗粒；适应症：儿童功能性腹痛。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264874",
+      "identifiers": {
+        "nmpa": "CTR20264874"
+      },
+      "briefTitle": "评估HW231019片在术后试验参与者中单次口服给药的药代动力学及安全性I期临床试验",
+      "officialTitle": "评估HW231019片在术后试验参与者中单次口服给药的药代动力学及安全性I期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于急性疼痛的治疗"
+      ],
+      "keywords": [
+        "HW231019片"
+      ],
+      "interventions": [
+        {
+          "name": "HW231019片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估HW231019片在术后试验参与者中单次口服给药的药代动力学及安全性I期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264874",
+      "plainSummary": "NMPA 公开登记：HW231019片；适应症：用于急性疼痛的治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264873",
+      "identifiers": {
+        "nmpa": "CTR20264873"
+      },
+      "briefTitle": "屈螺酮炔雌醇片（Ⅱ）在空腹条件下的吸收动力学研究",
+      "officialTitle": "屈螺酮炔雌醇片（Ⅱ）在空腹条件下的吸收动力学研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "女性口服避孕"
+      ],
+      "keywords": [
+        "屈螺酮炔雌醇片(Ⅱ)"
+      ],
+      "interventions": [
+        {
+          "name": "屈螺酮炔雌醇片(Ⅱ)",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "屈螺酮炔雌醇片（Ⅱ）在空腹条件下的吸收动力学研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264873",
+      "plainSummary": "NMPA 公开登记：屈螺酮炔雌醇片(Ⅱ)；适应症：女性口服避孕。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264872",
+      "identifiers": {
+        "nmpa": "CTR20264872"
+      },
+      "briefTitle": "盐酸普拉克索缓释片1.5 mg人体生物等效性预试验研究（餐后）",
+      "officialTitle": "盐酸普拉克索缓释片1.5 mg人体生物等效性预试验研究（餐后）",
+      "statusCode": "RECRUITING",
+      "statusLabel": "招募中",
+      "conditions": [
+        "成人特发性帕金森病"
+      ],
+      "keywords": [
+        "盐酸普拉克索缓释片"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸普拉克索缓释片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸普拉克索缓释片1.5 mg人体生物等效性预试验研究（餐后）"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264872",
+      "plainSummary": "NMPA 公开登记：盐酸普拉克索缓释片；适应症：成人特发性帕金森病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264870",
+      "identifiers": {
+        "nmpa": "CTR20264870"
+      },
+      "briefTitle": "BN020827H生物等效性试验",
+      "officialTitle": "BN020827H生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "参比制剂：适用于治疗12岁及以上患者的癫痫部分性发作。 受试制剂：用于12岁及以上的癫痫患者部分性发作的加用治疗。"
+      ],
+      "keywords": [
+        "BN020827H"
+      ],
+      "interventions": [
+        {
+          "name": "BN020827H",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "BN020827H生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264870",
+      "plainSummary": "NMPA 公开登记：BN020827H；适应症：参比制剂：适用于治疗12岁及以上患者的癫痫部分性发作。 受试制剂：用于12岁及以上的癫痫患者部分性发作的加用治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264866",
+      "identifiers": {
+        "nmpa": "CTR20264866"
+      },
+      "briefTitle": "氯巴占口服混悬液人体生物等效性试验",
+      "officialTitle": "氯巴占口服混悬液人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于 2 岁及以上 Lennox-Gastaut 综合征（LGS）患者癫痫发作的联合治疗。"
+      ],
+      "keywords": [
+        "氯巴占口服混悬液"
+      ],
+      "interventions": [
+        {
+          "name": "氯巴占口服混悬液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "氯巴占口服混悬液人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264866",
+      "plainSummary": "NMPA 公开登记：氯巴占口服混悬液；适应症：适用于 2 岁及以上 Lennox-Gastaut 综合征（LGS）患者癫痫发作的联合治疗。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264865",
+      "identifiers": {
+        "nmpa": "CTR20264865"
+      },
+      "briefTitle": "苯磺酸美洛加巴林片生物等效性试验",
+      "officialTitle": "苯磺酸美洛加巴林片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品用于治疗成人糖尿病性周围神经病理性疼痛"
+      ],
+      "keywords": [
+        "苯磺酸美洛加巴林片"
+      ],
+      "interventions": [
+        {
+          "name": "苯磺酸美洛加巴林片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "苯磺酸美洛加巴林片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264865",
+      "plainSummary": "NMPA 公开登记：苯磺酸美洛加巴林片；适应症：本品用于治疗成人糖尿病性周围神经病理性疼痛。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264861",
+      "identifiers": {
+        "nmpa": "CTR20264861"
+      },
+      "briefTitle": "评价注射用重组A型肉毒毒素（Sf9细胞，150 kD天然氨基酸序列）暂时性改善上面部皱纹的安全性、耐受性Ib/Ⅱ期临床研究",
+      "officialTitle": "评价注射用重组A型肉毒毒素（Sf9细胞，150 kD天然氨基酸序列）暂时性改善上面部皱纹的安全性、耐受性Ib/Ⅱ期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "暂时性改善65岁及65岁以下成人上面部皱纹"
+      ],
+      "keywords": [
+        "注射用重组 A 型肉毒毒素（Sf9 细 胞，150 kD 天然氨基酸序列）"
+      ],
+      "interventions": [
+        {
+          "name": "注射用重组 A 型肉毒毒素（Sf9 细 胞，150 kD 天然氨基酸序列）",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价注射用重组A型肉毒毒素（Sf9细胞，150 kD天然氨基酸序列）暂时性改善上面部皱纹的安全性、耐受性Ib/Ⅱ期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264861",
+      "plainSummary": "NMPA 公开登记：注射用重组 A 型肉毒毒素（Sf9 细 胞，150 kD 天然氨基酸序列）；适应症：暂时性改善65岁及65岁以下成人上面部皱纹。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264846",
+      "identifiers": {
+        "nmpa": "CTR20264846"
+      },
+      "briefTitle": "乌帕替尼缓释片人体生物等效性试验",
+      "officialTitle": "乌帕替尼缓释片人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "特应性皮炎、类风湿关节炎、银屑病关节炎、溃疡性结肠炎、克罗恩病、放射学阴性中轴型脊柱关节炎（nr-axSpA）、强直性脊柱炎（AS，放射学阳性中轴型脊柱关节炎）、巨细胞动脉炎。"
+      ],
+      "keywords": [
+        "乌帕替尼缓释片"
+      ],
+      "interventions": [
+        {
+          "name": "乌帕替尼缓释片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "乌帕替尼缓释片人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264846",
+      "plainSummary": "NMPA 公开登记：乌帕替尼缓释片；适应症：特应性皮炎、类风湿关节炎、银屑病关节炎、溃疡性结肠炎、克罗恩病、放射学阴性中轴型脊柱关节炎（nr-axSpA）、强直性脊柱炎（AS，放射学阳性中轴型脊柱关节炎）、巨细胞动脉炎。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264842",
+      "identifiers": {
+        "nmpa": "CTR20264842"
+      },
+      "briefTitle": "[14C]CS060380在中国健康男性的物质平衡研究",
+      "officialTitle": "[14C]CS060380在中国健康男性的物质平衡研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "非酒精性脂肪性肝病/非酒精性脂肪性肝炎"
+      ],
+      "keywords": [
+        "CS060380片"
+      ],
+      "interventions": [
+        {
+          "name": "CS060380片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "[14C]CS060380在中国健康男性的物质平衡研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264842",
+      "plainSummary": "NMPA 公开登记：CS060380片；适应症：非酒精性脂肪性肝病/非酒精性脂肪性肝炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264833",
+      "identifiers": {
+        "nmpa": "CTR20264833"
+      },
+      "briefTitle": "芦沃美替尼片（FCN-159片）长期治疗儿童难治/复发性朗格汉斯细胞组织细胞增生症的疗效和安全性随访研究",
+      "officialTitle": "芦沃美替尼片（FCN-159片）长期治疗儿童难治/复发性朗格汉斯细胞组织细胞增生症的疗效和安全性随访研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "儿童难治/复发性朗格汉斯细胞组织细胞增生症"
+      ],
+      "keywords": [
+        "FCN-159片"
+      ],
+      "interventions": [
+        {
+          "name": "FCN-159片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "芦沃美替尼片（FCN-159片）长期治疗儿童难治/复发性朗格汉斯细胞组织细胞增生症的疗效和安全性随访研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264833",
+      "plainSummary": "NMPA 公开登记：FCN-159片；适应症：儿童难治/复发性朗格汉斯细胞组织细胞增生症。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
