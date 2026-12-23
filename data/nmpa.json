@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T10:35:05Z",
-  "sourceProcessedAt": "2026-12-22T10:35:05Z",
+  "generatedAt": "2026-12-23T10:36:18Z",
+  "sourceProcessedAt": "2026-12-23T10:36:18Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 567,
+  "recordCount": 576,
   "records": [
     {
       "id": "CTR20260083",
@@ -20412,6 +20412,330 @@
       "developmentStageLabel": "阶段未公开",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264833",
       "plainSummary": "NMPA 公开登记：FCN-159片；适应症：儿童难治/复发性朗格汉斯细胞组织细胞增生症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264910",
+      "identifiers": {
+        "nmpa": "CTR20264910"
+      },
+      "briefTitle": "恩格列净片空腹人体生物等效性试验",
+      "officialTitle": "恩格列净片空腹人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品适用于治疗2型糖尿病"
+      ],
+      "keywords": [
+        "恩格列净片"
+      ],
+      "interventions": [
+        {
+          "name": "恩格列净片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "恩格列净片空腹人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264910",
+      "plainSummary": "NMPA 公开登记：恩格列净片；适应症：本品适用于治疗2型糖尿病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264900",
+      "identifiers": {
+        "nmpa": "CTR20264900"
+      },
+      "briefTitle": "达格列净片在人体内生物等效性试验",
+      "officialTitle": "达格列净片在人体内生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "①用于2型糖尿病成人患者。 单药治疗 可作为单药治疗，在饮食和运动基础上改善血糖控制。 联合治疗 当单独使用盐酸二甲双胍血糖控制不佳时，可与盐酸二甲双胍联合使用，在饮食和运动基础上改善血糖控制。 当单独使用胰岛素或胰岛素联合口服降糖药血糖控制不佳时，可与胰岛素联合使用，在饮食和运动基础上改善血糖控制。 ②用于心力衰竭成人患者 用于射血分数降低的心力衰竭（HFrEF）成人患者（NYHAII-IV级），降低心血管死亡和因心力衰竭住院的风险。 ③用于慢性肾脏病成人患者： 降低有进展风险的慢性肾脏病成人患者的eGFR持续下降、终末期肾病、心血管死亡和因心力衰竭而住院的风险。 ④重要的使用限制 本品不适用于治疗1型糖尿病或糖尿病酮症酸中毒。"
+      ],
+      "keywords": [
+        "达格列净片"
+      ],
+      "interventions": [
+        {
+          "name": "达格列净片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "达格列净片在人体内生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264900",
+      "plainSummary": "NMPA 公开登记：达格列净片；适应症：①用于2型糖尿病成人患者。 单药治疗 可作为单药治疗，在饮食和运动基础上改善血糖控制。 联合治疗 当单独使用盐酸二甲双胍血糖控制不佳时，可与盐酸二甲双胍联合使用，在饮食和运动基础上改善血糖控制。 当单独使用胰岛素或胰岛素联合口服降糖药血糖控制不佳时，可与胰岛素联合使用，在饮食和运动基础上改善血糖控制。 ②用于心力衰竭成人患者 用于射血分数降低的心力衰竭（HFrEF）成人患者（NYHAII-IV级），降低心血管死亡和因心力衰竭住院的风险。 ③用于慢性肾脏病成人患者： 降低有进展风险的慢性肾脏病成人患者的eGFR持续下降、终末期肾病、心血管死亡和因心力衰竭而住院的风险。 ④重要的使用限制 本品不适用于治疗1型糖尿病或糖尿病酮症酸中毒。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264889",
+      "identifiers": {
+        "nmpa": "CTR20264889"
+      },
+      "briefTitle": "瑞舒伐他汀钙片在空腹条件下的人体生物等效性试验",
+      "officialTitle": "瑞舒伐他汀钙片在空腹条件下的人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品适用于经饮食控制和其它非药物治疗(如：运动治疗、减轻体重)仍不能适当控制血脂异常的原发性高胆固醇血症(Ⅱa型，包括杂合子家族性高胆固醇血症)或混合型血脂异常症(Ⅱb型)。本品在降脂治疗的同时，可延缓成人患者的动脉粥样硬化进展。 本品也适用于纯合子家族性高胆固醇血症的患者，作为饮食控制和其它降脂措施(如LDL去除疗法)的辅助治疗，或在这些方法不适用时使用。"
+      ],
+      "keywords": [
+        "瑞舒伐他汀钙片"
+      ],
+      "interventions": [
+        {
+          "name": "瑞舒伐他汀钙片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "瑞舒伐他汀钙片在空腹条件下的人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264889",
+      "plainSummary": "NMPA 公开登记：瑞舒伐他汀钙片；适应症：本品适用于经饮食控制和其它非药物治疗(如：运动治疗、减轻体重)仍不能适当控制血脂异常的原发性高胆固醇血症(Ⅱa型，包括杂合子家族性高胆固醇血症)或混合型血脂异常症(Ⅱb型)。本品在降脂治疗的同时，可延缓成人患者的动脉粥样硬化进展。 本品也适用于纯合子家族性高胆固醇血症的患者，作为饮食控制和其它降脂措施(如LDL去除疗法)的辅助治疗，或在这些方法不适用时使用。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264883",
+      "identifiers": {
+        "nmpa": "CTR20264883"
+      },
+      "briefTitle": "EP-0210单抗注射液在成人活动性强直性脊柱炎（AS）试验参与者的Ⅱa期临床研究",
+      "officialTitle": "EP-0210单抗注射液在成人活动性强直性脊柱炎（AS）试验参与者的Ⅱa期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "强直性脊柱炎"
+      ],
+      "keywords": [
+        "EP-0210单抗注射液"
+      ],
+      "interventions": [
+        {
+          "name": "EP-0210单抗注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "EP-0210单抗注射液在成人活动性强直性脊柱炎（AS）试验参与者的Ⅱa期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264883",
+      "plainSummary": "NMPA 公开登记：EP-0210单抗注射液；适应症：强直性脊柱炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264878",
+      "identifiers": {
+        "nmpa": "CTR20264878"
+      },
+      "briefTitle": "盐酸奥洛他定口崩片生物等效性试验",
+      "officialTitle": "盐酸奥洛他定口崩片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "成人：过敏性鼻炎、荨麻疹、瘙痒性皮肤病(湿疹、皮炎、痒疹、皮肤瘙痒症、寻常性银屑病、 渗出性多形红斑)。 儿童：过敏性鼻炎、荨麻疹、瘙痒性皮肤病(湿疹、皮炎、皮肤瘙痒)。"
+      ],
+      "keywords": [
+        "盐酸奥洛他定口崩片"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸奥洛他定口崩片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "盐酸奥洛他定口崩片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264878",
+      "plainSummary": "NMPA 公开登记：盐酸奥洛他定口崩片；适应症：成人：过敏性鼻炎、荨麻疹、瘙痒性皮肤病(湿疹、皮炎、痒疹、皮肤瘙痒症、寻常性银屑病、 渗出性多形红斑)。 儿童：过敏性鼻炎、荨麻疹、瘙痒性皮肤病(湿疹、皮炎、皮肤瘙痒)。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264869",
+      "identifiers": {
+        "nmpa": "CTR20264869"
+      },
+      "briefTitle": "评估受试制剂盐酸二甲双胍缓释片（规格：0.5 g）与参比制剂Glucophage® SR（规格：500 mg）在健康成年试验参与者空腹和餐后状态下的单中心、开放、随机、单剂量、两周期、两序列、交叉生物等效性试验",
+      "officialTitle": "评估受试制剂盐酸二甲双胍缓释片（规格：0.5 g）与参比制剂Glucophage® SR（规格：500 mg）在健康成年试验参与者空腹和餐后状态下的单中心、开放、随机、单剂量、两周期、两序列、交叉生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本品用于单纯饮食控制及体育锻炼治疗无效的成人2型糖尿病，可以单药治疗，也可以与磺脲类药物或胰岛素联合。"
+      ],
+      "keywords": [
+        "盐酸二甲双胍缓释片"
+      ],
+      "interventions": [
+        {
+          "name": "盐酸二甲双胍缓释片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估受试制剂盐酸二甲双胍缓释片（规格：0.5 g）与参比制剂Glucophage® SR（规格：500 mg）在健康成年试验参与者空腹和餐后状态下的单中心、开放、随机、单剂量、两周期、两序列、交叉生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264869",
+      "plainSummary": "NMPA 公开登记：盐酸二甲双胍缓释片；适应症：本品用于单纯饮食控制及体育锻炼治疗无效的成人2型糖尿病，可以单药治疗，也可以与磺脲类药物或胰岛素联合。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264867",
+      "identifiers": {
+        "nmpa": "CTR20264867"
+      },
+      "briefTitle": "地拉罗司分散片生物等效性试验",
+      "officialTitle": "地拉罗司分散片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于治疗年龄大于2岁的β-地中海贫血患者因频繁输血（每月浓缩红细胞的给予量≥7ml/kg）所致慢性铁过载：对于其它输血依赖性疾病所致的铁过载，本品中国患者的安全有效性数据有限，建议遵医嘱使用。 也用于治疗10岁及10岁以上非输血依赖性地中海贫血综合征患者的慢性铁过载。"
+      ],
+      "keywords": [
+        "地拉罗司分散片"
+      ],
+      "interventions": [
+        {
+          "name": "地拉罗司分散片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "地拉罗司分散片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264867",
+      "plainSummary": "NMPA 公开登记：地拉罗司分散片；适应症：用于治疗年龄大于2岁的β-地中海贫血患者因频繁输血（每月浓缩红细胞的给予量≥7ml/kg）所致慢性铁过载：对于其它输血依赖性疾病所致的铁过载，本品中国患者的安全有效性数据有限，建议遵医嘱使用。 也用于治疗10岁及10岁以上非输血依赖性地中海贫血综合征患者的慢性铁过载。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264860",
+      "identifiers": {
+        "nmpa": "CTR20264860"
+      },
+      "briefTitle": "米格列醇口崩片生物等效性试验",
+      "officialTitle": "米格列醇口崩片生物等效性试验",
+      "statusCode": "RECRUITING",
+      "statusLabel": "招募中",
+      "conditions": [
+        "糖尿病患者餐后血糖升高的改善（仅适用于以下情况：在饮食疗法和运动疗法中未达到充分疗效的患者，或在饮食疗法和运动疗法基础上联合使用磺脲类药物、双胍类药物或胰岛素制剂仍未能取得理想效果的患者）。"
+      ],
+      "keywords": [
+        "米格列醇口崩片"
+      ],
+      "interventions": [
+        {
+          "name": "米格列醇口崩片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "米格列醇口崩片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264860",
+      "plainSummary": "NMPA 公开登记：米格列醇口崩片；适应症：糖尿病患者餐后血糖升高的改善（仅适用于以下情况：在饮食疗法和运动疗法中未达到充分疗效的患者，或在饮食疗法和运动疗法基础上联合使用磺脲类药物、双胍类药物或胰岛素制剂仍未能取得理想效果的患者）。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264859",
+      "identifiers": {
+        "nmpa": "CTR20264859"
+      },
+      "briefTitle": "地奈德软膏在中国健康成年试验参与者中的一项单中心、随机、开放、单次给药的生物等效性研究（药代动力学对比研究/初步剂量持续时间-效应研究/关键体内生物等效性研究）",
+      "officialTitle": "地奈德软膏在中国健康成年试验参与者中的一项单中心、随机、开放、单次给药的生物等效性研究（药代动力学对比研究/初步剂量持续时间-效应研究/关键体内生物等效性研究）",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于缓解皮质类固醇反应性皮肤病的炎症和瘙痒症状。"
+      ],
+      "keywords": [
+        "地奈德软膏"
+      ],
+      "interventions": [
+        {
+          "name": "地奈德软膏",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "地奈德软膏在中国健康成年试验参与者中的一项单中心、随机、开放、单次给药的生物等效性研究（药代动力学对比研究/初步剂量持续时间-效应研究/关键体内生物等效性研究）"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264859",
+      "plainSummary": "NMPA 公开登记：地奈德软膏；适应症：用于缓解皮质类固醇反应性皮肤病的炎症和瘙痒症状。。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
