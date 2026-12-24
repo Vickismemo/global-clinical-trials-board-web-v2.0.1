@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T10:36:18Z",
-  "sourceProcessedAt": "2026-12-23T10:36:18Z",
+  "generatedAt": "2026-12-24T10:45:34Z",
+  "sourceProcessedAt": "2026-12-24T10:45:34Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 576,
+  "recordCount": 583,
   "records": [
     {
       "id": "CTR20260083",
@@ -20736,6 +20736,258 @@
       "developmentStageLabel": "BE 生物等效性试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264859",
       "plainSummary": "NMPA 公开登记：地奈德软膏；适应症：用于缓解皮质类固醇反应性皮肤病的炎症和瘙痒症状。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264927",
+      "identifiers": {
+        "nmpa": "CTR20264927"
+      },
+      "briefTitle": "评价BX-2501片在腹部术后急性疼痛患者中多次给药、剂量递增的安全性与耐受性和药代动力学特征及暴露–效应关系的Ib期临床试验",
+      "officialTitle": "评价BX-2501片在腹部术后急性疼痛患者中多次给药、剂量递增的安全性与耐受性和药代动力学特征及暴露–效应关系的Ib期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于急性疼痛的治疗"
+      ],
+      "keywords": [
+        "BX-2501片"
+      ],
+      "interventions": [
+        {
+          "name": "BX-2501片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价BX-2501片在腹部术后急性疼痛患者中多次给药、剂量递增的安全性与耐受性和药代动力学特征及暴露–效应关系的Ib期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264927",
+      "plainSummary": "NMPA 公开登记：BX-2501片；适应症：用于急性疼痛的治疗。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264915",
+      "identifiers": {
+        "nmpa": "CTR20264915"
+      },
+      "briefTitle": "磷酸芦可替尼片生物等效性试验",
+      "officialTitle": "磷酸芦可替尼片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "骨髓纤维化、移植物抗宿主病"
+      ],
+      "keywords": [
+        "磷酸芦可替尼片"
+      ],
+      "interventions": [
+        {
+          "name": "磷酸芦可替尼片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "磷酸芦可替尼片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264915",
+      "plainSummary": "NMPA 公开登记：磷酸芦可替尼片；适应症：骨髓纤维化、移植物抗宿主病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264911",
+      "identifiers": {
+        "nmpa": "CTR20264911"
+      },
+      "briefTitle": "雷米普利片空腹生物等效性试验",
+      "officialTitle": "雷米普利片空腹生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "（1）原发性高血压； （2）急性心肌梗死（2-9 天）后出现的轻-中度心力衰竭（NYHA II和III）； （3）非糖尿病肾病患者（肌酐清除率＜70 mL/min/1.73m2，尿蛋白>1 g/天），尤其是伴有动脉高血压的患者； （4）降低心肌梗死、卒中和心血管原因死亡的风险。 用于55岁以上，因为冠状动脉疾病、卒中、外周血管病或糖尿病病史并伴有至少一个其他 心血管危险因素导致发生重大心血管事件风险增高的患者，以降低心肌梗死、卒中和心血管因素所致死亡的风险。 注：本品不是原发性醛固酮增多症的治疗选择"
+      ],
+      "keywords": [
+        "雷米普利片"
+      ],
+      "interventions": [
+        {
+          "name": "雷米普利片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "雷米普利片空腹生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264911",
+      "plainSummary": "NMPA 公开登记：雷米普利片；适应症：（1）原发性高血压； （2）急性心肌梗死（2-9 天）后出现的轻-中度心力衰竭（NYHA II和III）； （3）非糖尿病肾病患者（肌酐清除率＜70 mL/min/1.73m2，尿蛋白>1 g/天），尤其是伴有动脉高血压的患者； （4）降低心肌梗死、卒中和心血管原因死亡的风险。 用于55岁以上，因为冠状动脉疾病、卒中、外周血管病或糖尿病病史并伴有至少一个其他 心血管危险因素导致发生重大心血管事件风险增高的患者，以降低心肌梗死、卒中和心血管因素所致死亡的风险。 注：本品不是原发性醛固酮增多症的治疗选择。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264905",
+      "identifiers": {
+        "nmpa": "CTR20264905"
+      },
+      "briefTitle": "评估受试制剂替米沙坦片（规格：40 mg）与参比制剂替米沙坦片（Micardis®，规格：40 mg）在健康成年试验参与者空腹和餐后状态下的单中心、开放、随机、单剂量、四周期、两序列、完全重复交叉生物等效性试验",
+      "officialTitle": "评估受试制剂替米沙坦片（规格：40 mg）与参比制剂替米沙坦片（Micardis®，规格：40 mg）在健康成年试验参与者空腹和餐后状态下的单中心、开放、随机、单剂量、四周期、两序列、完全重复交叉生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "1.高血压：用于成人原发性高血压的治疗；2.心血管疾病预防：用于降低伴有以下情况的成人患者的心血管疾病发病率：确诊的动脉粥样硬化性心血管疾病（有冠心病、脑卒中或外周动脉疾病病史），或伴有靶器官损害的2型糖尿病。"
+      ],
+      "keywords": [
+        "替米沙坦片"
+      ],
+      "interventions": [
+        {
+          "name": "替米沙坦片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评估受试制剂替米沙坦片（规格：40 mg）与参比制剂替米沙坦片（Micardis®，规格：40 mg）在健康成年试验参与者空腹和餐后状态下的单中心、开放、随机、单剂量、四周期、两序列、完全重复交叉生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264905",
+      "plainSummary": "NMPA 公开登记：替米沙坦片；适应症：1.高血压：用于成人原发性高血压的治疗；2.心血管疾病预防：用于降低伴有以下情况的成人患者的心血管疾病发病率：确诊的动脉粥样硬化性心血管疾病（有冠心病、脑卒中或外周动脉疾病病史），或伴有靶器官损害的2型糖尿病。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264897",
+      "identifiers": {
+        "nmpa": "CTR20264897"
+      },
+      "briefTitle": "HP570片在健康试验参与者中的安全性、耐受性、药代动力学、药效动力学及食物影响的临床试验",
+      "officialTitle": "HP570片在健康试验参与者中的安全性、耐受性、药代动力学、药效动力学及食物影响的临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "健康人"
+      ],
+      "keywords": [
+        "HP570片"
+      ],
+      "interventions": [
+        {
+          "name": "HP570片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "HP570片在健康试验参与者中的安全性、耐受性、药代动力学、药效动力学及食物影响的临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264897",
+      "plainSummary": "NMPA 公开登记：HP570片；适应症：健康人。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264894",
+      "identifiers": {
+        "nmpa": "CTR20264894"
+      },
+      "briefTitle": "多替诺雷片生物等效性试验",
+      "officialTitle": "多替诺雷片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "适用于痛风伴高尿酸血症患者"
+      ],
+      "keywords": [
+        "多替诺雷片"
+      ],
+      "interventions": [
+        {
+          "name": "多替诺雷片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "多替诺雷片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264894",
+      "plainSummary": "NMPA 公开登记：多替诺雷片；适应症：适用于痛风伴高尿酸血症患者。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264880",
+      "identifiers": {
+        "nmpa": "CTR20264880"
+      },
+      "briefTitle": "法维拉韦片（规格：0.8 g）生物等效性研究",
+      "officialTitle": "法维拉韦片（规格：0.8 g）生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "新型或复发流感病毒感染的治疗（仅限于其它抗流感病毒药物治疗无效或效果不佳时使用）"
+      ],
+      "keywords": [
+        "法维拉韦片"
+      ],
+      "interventions": [
+        {
+          "name": "法维拉韦片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "法维拉韦片（规格：0.8 g）生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264880",
+      "plainSummary": "NMPA 公开登记：法维拉韦片；适应症：新型或复发流感病毒感染的治疗（仅限于其它抗流感病毒药物治疗无效或效果不佳时使用）。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
