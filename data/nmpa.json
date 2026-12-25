@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T10:45:34Z",
-  "sourceProcessedAt": "2026-12-24T10:45:34Z",
+  "generatedAt": "2026-12-25T10:54:38Z",
+  "sourceProcessedAt": "2026-12-25T10:54:38Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 583,
+  "recordCount": 592,
   "records": [
     {
       "id": "CTR20260083",
@@ -20988,6 +20988,330 @@
       "developmentStageLabel": "BE 生物等效性试验",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264880",
       "plainSummary": "NMPA 公开登记：法维拉韦片；适应症：新型或复发流感病毒感染的治疗（仅限于其它抗流感病毒药物治疗无效或效果不佳时使用）。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264956",
+      "identifiers": {
+        "nmpa": "CTR20264956"
+      },
+      "briefTitle": "磷酸奥司他韦颗粒人体生物等效性研究",
+      "officialTitle": "磷酸奥司他韦颗粒人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "甲型或乙型流感病毒感染的治疗及预防"
+      ],
+      "keywords": [
+        "磷酸奥司他韦颗粒"
+      ],
+      "interventions": [
+        {
+          "name": "磷酸奥司他韦颗粒",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "磷酸奥司他韦颗粒人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264956",
+      "plainSummary": "NMPA 公开登记：磷酸奥司他韦颗粒；适应症：甲型或乙型流感病毒感染的治疗及预防。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264947",
+      "identifiers": {
+        "nmpa": "CTR20264947"
+      },
+      "briefTitle": "厄贝沙坦氢氯噻嗪片生物等效性试验",
+      "officialTitle": "厄贝沙坦氢氯噻嗪片生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于治疗原发性高血压。 该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。"
+      ],
+      "keywords": [
+        "厄贝沙坦氢氯噻嗪片"
+      ],
+      "interventions": [
+        {
+          "name": "厄贝沙坦氢氯噻嗪片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "厄贝沙坦氢氯噻嗪片生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264947",
+      "plainSummary": "NMPA 公开登记：厄贝沙坦氢氯噻嗪片；适应症：用于治疗原发性高血压。 该固定剂量复方用于治疗单用厄贝沙坦或氢氯噻嗪不能有效控制血压的患者。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264945",
+      "identifiers": {
+        "nmpa": "CTR20264945"
+      },
+      "briefTitle": "硝酸甘油舌下片人体生物等效性试验",
+      "officialTitle": "硝酸甘油舌下片人体生物等效性试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "用于预防和迅速缓解因冠状动脉疾病引起的心绞痛发作。"
+      ],
+      "keywords": [
+        "硝酸甘油舌下片"
+      ],
+      "interventions": [
+        {
+          "name": "硝酸甘油舌下片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "硝酸甘油舌下片人体生物等效性试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264945",
+      "plainSummary": "NMPA 公开登记：硝酸甘油舌下片；适应症：用于预防和迅速缓解因冠状动脉疾病引起的心绞痛发作。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264941",
+      "identifiers": {
+        "nmpa": "CTR20264941"
+      },
+      "briefTitle": "一项评估CG001注射液治疗补体介导的肾小球疾病（原发性IgA肾病、C3肾小球病、免疫复合物-膜增生性肾病、特发性膜性肾病、狼疮性肾炎、糖尿病肾病）的有效性和安全性的II期临床试验",
+      "officialTitle": "一项评估CG001注射液治疗补体介导的肾小球疾病（原发性IgA肾病、C3肾小球病、免疫复合物-膜增生性肾病、特发性膜性肾病、狼疮性肾炎、糖尿病肾病）的有效性和安全性的II期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "原发性IgA肾病、 C3肾小球病、免疫复合物-膜增生性肾病、特发性膜性肾病、狼疮性肾炎、 糖尿病肾病"
+      ],
+      "keywords": [
+        "CG001注射液"
+      ],
+      "interventions": [
+        {
+          "name": "CG001注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "一项评估CG001注射液治疗补体介导的肾小球疾病（原发性IgA肾病、C3肾小球病、免疫复合物-膜增生性肾病、特发性膜性肾病、狼疮性肾炎、糖尿病肾病）的有效性和安全性的II期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE2",
+      "developmentStageLabel": "Ⅱ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264941",
+      "plainSummary": "NMPA 公开登记：CG001注射液；适应症：原发性IgA肾病、 C3肾小球病、免疫复合物-膜增生性肾病、特发性膜性肾病、狼疮性肾炎、 糖尿病肾病。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264935",
+      "identifiers": {
+        "nmpa": "CTR20264935"
+      },
+      "briefTitle": "评价Izicopan（INF904）的安全性、耐受性和药代动力学（PK）研究",
+      "officialTitle": "评价Izicopan（INF904）的安全性、耐受性和药代动力学（PK）研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "抗中性粒细胞胞质抗体相关性血管炎"
+      ],
+      "keywords": [
+        "Izicopan软胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "Izicopan软胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价Izicopan（INF904）的安全性、耐受性和药代动力学（PK）研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264935",
+      "plainSummary": "NMPA 公开登记：Izicopan软胶囊；适应症：抗中性粒细胞胞质抗体相关性血管炎。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264932",
+      "identifiers": {
+        "nmpa": "CTR20264932"
+      },
+      "briefTitle": "左卡尼汀咀嚼片空腹人体生物等效性研究",
+      "officialTitle": "左卡尼汀咀嚼片空腹人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "原发性和继发性肉碱缺乏症。"
+      ],
+      "keywords": [
+        "左卡尼汀咀嚼片"
+      ],
+      "interventions": [
+        {
+          "name": "左卡尼汀咀嚼片",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "左卡尼汀咀嚼片空腹人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264932",
+      "plainSummary": "NMPA 公开登记：左卡尼汀咀嚼片；适应症：原发性和继发性肉碱缺乏症。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264917",
+      "identifiers": {
+        "nmpa": "CTR20264917"
+      },
+      "briefTitle": "研究者选择的化疗联合或不联合 Zoldonrasib 一线治疗在转移性 KRAS G12D 突变型胰腺腺癌的III 期研究",
+      "officialTitle": "研究者选择的化疗联合或不联合 Zoldonrasib 一线治疗在转移性 KRAS G12D 突变型胰腺腺癌的III 期研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "转移性 KRAS G12D 突变型胰腺腺癌"
+      ],
+      "keywords": [
+        "NA"
+      ],
+      "interventions": [
+        {
+          "name": "NA",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "研究者选择的化疗联合或不联合 Zoldonrasib 一线治疗在转移性 KRAS G12D 突变型胰腺腺癌的III 期研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "UNKNOWN",
+      "developmentStageLabel": "阶段未公开",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264917",
+      "plainSummary": "NMPA 公开登记：NA；适应症：转移性 KRAS G12D 突变型胰腺腺癌。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264913",
+      "identifiers": {
+        "nmpa": "CTR20264913"
+      },
+      "briefTitle": "甲苯磺酸卢美哌隆胶囊人体生物等效性研究",
+      "officialTitle": "甲苯磺酸卢美哌隆胶囊人体生物等效性研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "成人精神分裂症"
+      ],
+      "keywords": [
+        "甲苯磺酸卢美哌隆胶囊"
+      ],
+      "interventions": [
+        {
+          "name": "甲苯磺酸卢美哌隆胶囊",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "甲苯磺酸卢美哌隆胶囊人体生物等效性研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "BE",
+      "developmentStageLabel": "BE 生物等效性试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264913",
+      "plainSummary": "NMPA 公开登记：甲苯磺酸卢美哌隆胶囊；适应症：成人精神分裂症。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20264906",
+      "identifiers": {
+        "nmpa": "CTR20264906"
+      },
+      "briefTitle": "复制缺陷型猴痘疫苗Ⅰ期临床试验",
+      "officialTitle": "复制缺陷型猴痘疫苗Ⅰ期临床试验",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "本疫苗接种后，可刺激机体产生主动免疫应答，用于预防猴痘病毒感染。"
+      ],
+      "keywords": [
+        "复制缺陷型猴痘疫苗"
+      ],
+      "interventions": [
+        {
+          "name": "复制缺陷型猴痘疫苗",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "复制缺陷型猴痘疫苗Ⅰ期临床试验"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PHASE1",
+      "developmentStageLabel": "Ⅰ期",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264906",
+      "plainSummary": "NMPA 公开登记：复制缺陷型猴痘疫苗；适应症：本疫苗接种后，可刺激机体产生主动免疫应答，用于预防猴痘病毒感染。。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
