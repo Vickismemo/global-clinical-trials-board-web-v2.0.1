@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T10:54:38Z",
-  "sourceProcessedAt": "2026-12-25T10:54:38Z",
+  "generatedAt": "2026-12-26T10:25:33Z",
+  "sourceProcessedAt": "2026-12-26T10:25:33Z",
   "note": "自动同步公开查询结果；包含公开列表、年度 CTR 前缀回填和交叉注册种子。不会绕过验证码、登录或访问控制。",
   "sourceName": "NMPA Drug Clinical Trial Registry",
-  "recordCount": 592,
+  "recordCount": 593,
   "records": [
     {
       "id": "CTR20260083",
@@ -21312,6 +21312,42 @@
       "developmentStageLabel": "Ⅰ期",
       "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20264906",
       "plainSummary": "NMPA 公开登记：复制缺陷型猴痘疫苗；适应症：本疫苗接种后，可刺激机体产生主动免疫应答，用于预防猴痘病毒感染。。",
+      "sponsor": {
+        "name": "未公开",
+        "classLabel": "企业/申办方"
+      }
+    },
+    {
+      "id": "CTR20234314",
+      "identifiers": {
+        "nmpa": "CTR20234314"
+      },
+      "briefTitle": "评价NV-A01治疗晚期恶性实体瘤患者的安全性、耐受性、药代动力学特征的剂量递增、开放的I期临床研究",
+      "officialTitle": "评价NV-A01治疗晚期恶性实体瘤患者的安全性、耐受性、药代动力学特征的剂量递增、开放的I期临床研究",
+      "statusCode": "NOT_YET_RECRUITING",
+      "statusLabel": "尚未招募",
+      "conditions": [
+        "晚期恶性实体瘤患者"
+      ],
+      "keywords": [
+        "重组NV-A01腺病毒注射液"
+      ],
+      "interventions": [
+        {
+          "name": "重组NV-A01腺病毒注射液",
+          "type": "DRUG",
+          "typeLabel": "药物",
+          "description": "评价NV-A01治疗晚期恶性实体瘤患者的安全性、耐受性、药代动力学特征的剂量递增、开放的I期临床研究"
+        }
+      ],
+      "registrationPathCode": "REGULATORY_DRUG",
+      "registrationPathNote": "记录来自国家药监局药物临床试验登记与信息公示平台，作为药品注册性临床试验路径证据展示。",
+      "researchTypeCode": "INTERVENTIONAL",
+      "researchTypeLabel": "干预性研究",
+      "developmentStageCode": "PK",
+      "developmentStageLabel": "PK 药代动力学试验",
+      "sourceRecordUrl": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20234314",
+      "plainSummary": "NMPA 公开登记：重组NV-A01腺病毒注射液；适应症：晚期恶性实体瘤患者。",
       "sponsor": {
         "name": "未公开",
         "classLabel": "企业/申办方"
